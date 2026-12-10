@@ -1,0 +1,10 @@
+google-genai>=1.0.0
+yt-dlp>=2026.11.23
+yt-dlp-ejs>=0.8.0
+bgutil-ytdlp-pot-provider>=2.0.0
+mpv>=1.0.8
+python-dotenv>=1.0.1
+babel>=2.14
+requests>=2.31
+vk_api>=11.9
+yandex-music>=2.2

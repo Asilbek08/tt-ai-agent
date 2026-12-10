@@ -1,0 +1,1008 @@
+# Uzbek translations for TT AI Agent.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the TT AI Agent project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: TT AI Agent\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-10 23:13+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: uz\n"
+"Language-Team: uz <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: src/bot.py:278 src/commands/user.py:57 src/commands/user.py:110
+#, python-brace-format
+msgid "Playing: {track_name}"
+msgstr "Ijro etilmoqda: {track_name}"
+
+#: src/bot.py:280 src/commands/user.py:56 src/commands/user.py:99
+#, python-brace-format
+msgid "Paused: {track_name}"
+msgstr "Pauzada: {track_name}"
+
+#: src/bot.py:282 src/commands/admin.py:226
+msgid "Voice transmission enabled"
+msgstr "Ovoz uzatish yoqildi"
+
+#: src/bot.py:489
+msgid "This channel does not exist"
+msgstr "Bunday kanal mavjud emas"
+
+#: src/bot.py:493
+#, python-brace-format
+msgid "Error joining channel: {error}"
+msgstr "Kanalga kirishda xato: {error}"
+
+#: src/bot.py:498
+msgid "Joined the channel"
+msgstr "Kanalga kirdim"
+
+#: src/bot.py:526 src/bot.py:534 src/bot.py:543 src/bot.py:605 src/bot.py:623
+#: src/bot.py:667 src/bot.py:856 src/bot.py:954 src/bot.py:999 src/bot.py:1055
+#: src/bot.py:1070 src/bot.py:1073 src/bot.py:1088 src/commands/__init__.py:100
+#: src/commands/user.py:466 src/player/proc.py:95 src/player/proc.py:189
+#: src/player/services.py:159 src/player/services.py:217
+#: src/player/services.py:357
+#, python-brace-format
+msgid "Error: {}"
+msgstr "Xato: {}"
+
+#: src/bot.py:528
+#, python-brace-format
+msgid "Account {} created"
+msgstr "{} akkaunti yaratildi"
+
+#: src/bot.py:536
+#, python-brace-format
+msgid "Account {} deleted"
+msgstr "{} akkaunti o'chirildi"
+
+#: src/bot.py:546 src/bot.py:639 src/commands/admin.py:23
+#: src/commands/admin.py:163 src/commands/user.py:305 src/commands/user.py:353
+#: src/commands/user.py:480 src/player/mpv_player.py:413
+#: src/player/mpv_player.py:785 src/player/mpv_player.py:824
+msgid "The list is empty"
+msgstr "Ro'yxat bo'sh"
+
+#: src/bot.py:547
+#, python-brace-format
+msgid "Accounts ({}): {}"
+msgstr "Akkauntlar ({}): {}"
+
+#: src/bot.py:596
+#, python-brace-format
+msgid "User not found: {}"
+msgstr "Foydalanuvchi topilmadi: {}"
+
+#: src/bot.py:598
+#, python-brace-format
+msgid "Several users match, be more precise: {}"
+msgstr "Bir nechta foydalanuvchi mos keldi, aniqroq yozing: {}"
+
+#: src/bot.py:600
+#, python-brace-format
+msgid "Server administrators cannot be kicked or banned: {}"
+msgstr "Server administratorlarini chiqarib yoki ban qilib bo'lmaydi: {}"
+
+#: src/bot.py:608
+#, python-brace-format
+msgid "{} is banned and kicked from the server"
+msgstr "{} ban qilindi va serverdan chiqarildi"
+
+#: src/bot.py:609
+#, python-brace-format
+msgid "{} is kicked from the server"
+msgstr "{} serverdan chiqarildi"
+
+#: src/bot.py:640
+#, python-brace-format
+msgid "Bans ({}):"
+msgstr "Banlar ({}):"
+
+#: src/bot.py:654
+#, python-brace-format
+msgid "No ban found for {}"
+msgstr "{} uchun ban topilmadi"
+
+#: src/bot.py:669
+#, python-brace-format
+msgid "Ban removed: {}"
+msgstr "Ban olib tashlandi: {}"
+
+#: src/bot.py:677
+msgid "Broadcast message sent"
+msgstr "Umumiy xabar yuborildi"
+
+#: src/bot.py:738 src/commands/__init__.py:88
+#, python-brace-format
+msgid "Unknown command. Send \"{prefix}h\" for help."
+msgstr "Noma'lum buyruq. Yordam uchun \"{prefix}h\" yuboring."
+
+#: src/bot.py:750 src/commands/__init__.py:106
+msgid "You are banned"
+msgstr "Siz bloklangansiz"
+
+#: src/bot.py:754 src/commands/__init__.py:110
+msgid "Bot is locked"
+msgstr "Bot qulflangan"
+
+#: src/bot.py:898 src/commands/user.py:58 src/commands/user.py:73
+msgid "Searching..."
+msgstr "Qidirilmoqda..."
+
+#: src/bot.py:957 src/commands/user.py:124 src/commands/user.py:128
+#, python-brace-format
+msgid "Volume: {}"
+msgstr "Ovoz: {}"
+
+#: src/bot.py:958
+#, python-brace-format
+msgid "Mode: {}"
+msgstr "Rejim: {}"
+
+#: src/bot.py:959
+#, python-brace-format
+msgid "Service: {}"
+msgstr "Provayder: {}"
+
+#: src/bot.py:961
+#, python-brace-format
+msgid "Speed: {}"
+msgstr "Tezlik: {}"
+
+#: src/bot.py:963
+#, python-brace-format
+msgid "Key: {}"
+msgstr "Ton: {}"
+
+#: src/bot.py:965 src/bot.py:1027 src/commands/user.py:98
+#: src/commands/user.py:109 src/player/mpv_player.py:402
+#: src/player/mpv_player.py:665 src/player/mpv_player.py:746
+#: src/player/mpv_player.py:754 src/player/mpv_player.py:771
+#: src/player/mpv_player.py:803 src/player/mpv_player.py:815
+msgid "Nothing is playing"
+msgstr "Hech narsa ijro etilmayapti"
+
+#: src/bot.py:966
+msgid "Playing"
+msgstr "ijro etilmoqda"
+
+#: src/bot.py:966
+msgid "Paused"
+msgstr "pauzada"
+
+#: src/bot.py:971
+msgid "live stream"
+msgstr "jonli efir"
+
+#: src/bot.py:974
+#, python-brace-format
+msgid "Requested by: {}"
+msgstr "So'ragan: {}"
+
+#: src/bot.py:976
+#, python-brace-format
+msgid "In queue: {}"
+msgstr "Navbatda: {}"
+
+#: src/bot.py:984
+msgid "yes"
+msgstr "ha"
+
+#: src/bot.py:984
+msgid "no"
+msgstr "yo'q"
+
+#: src/bot.py:986
+#, python-brace-format
+msgid "Connected: {}"
+msgstr "Serverga ulangan: {}"
+
+#: src/bot.py:987
+#, python-brace-format
+msgid "In channel: {}"
+msgstr "Kanalda: {}"
+
+#: src/bot.py:988
+#, python-brace-format
+msgid "Transmitting: {}"
+msgstr "Ovoz uzatilmoqda: {}"
+
+#: src/bot.py:989
+#, python-brace-format
+msgid "Language: {}"
+msgstr "Til: {}"
+
+#: src/bot.py:990
+#, python-brace-format
+msgid "AI model: {}"
+msgstr "AI modeli: {}"
+
+#: src/bot.py:1004
+msgid "Output devices:"
+msgstr "Chiqish qurilmalari:"
+
+#: src/bot.py:1005
+msgid "Input devices:"
+msgstr "Kirish qurilmalari:"
+
+#: src/bot.py:1024 src/bot.py:1064
+msgid "Cannot upload file to channel"
+msgstr "Faylni kanalga yuklab bo'lmadi"
+
+#: src/bot.py:1029 src/player/mpv_player.py:774 src/player/services.py:310
+msgid "This is not allowed for radio"
+msgstr "Radio uchun bu mumkin emas"
+
+#: src/bot.py:1031
+msgid "Live streams cannot be downloaded"
+msgstr "Jonli efirni yuklab bo'lmaydi"
+
+#: src/bot.py:1033
+msgid "Video can be downloaded only from YouTube"
+msgstr "Video faqat YouTube dan yuklanadi"
+
+#: src/bot.py:1036
+msgid "Downloading video..."
+msgstr "Video yuklanmoqda..."
+
+#: src/bot.py:1036
+msgid "Downloading..."
+msgstr "Yuklab olinmoqda..."
+
+#: src/bot.py:1079
+#, python-brace-format
+msgid "Uploaded: {}"
+msgstr "Kanalga yuklandi: {}"
+
+#: src/commands/__init__.py:108
+msgid "You are not in bot's channel"
+msgstr "Siz bot turgan kanalda emassiz"
+
+#: src/commands/__init__.py:112
+msgid "This command is blocked"
+msgstr "Bu buyruq bloklangan"
+
+#: src/commands/__init__.py:121 src/player/proc.py:89
+msgid "Unknown command"
+msgstr "Noma'lum buyruq"
+
+#: src/commands/__init__.py:125
+msgid "Admin commands:"
+msgstr "Admin buyruqlari:"
+
+#: src/commands/__init__.py:127
+#, python-brace-format
+msgid "Commands can be written with or without {prefix}."
+msgstr "Buyruqlarni {prefix} bilan ham, usiz ham yozish mumkin."
+
+#: src/commands/__init__.py:129
+msgid "Other messages are answered by the AI."
+msgstr "Qolgan xabarlarga AI javob beradi."
+
+#: src/commands/admin.py:16
+msgid "+/-COMMAND Blocks or unblocks commands. +COMMAND adds command to the blocklist. -COMMAND removes from it. Without a command shows the blocklist"
+msgstr "+/-BUYRUQ Buyruqlarni bloklaydi yoki blokdan chiqaradi. +BUYRUQ blok ro'yxatiga qo'shadi, -BUYRUQ undan olib tashlaydi. Buyruqsiz blok ro'yxatini ko'rsatadi"
+
+#: src/commands/admin.py:32
+msgid "This command is already added"
+msgstr "Bu buyruq allaqachon qo'shilgan"
+
+#: src/commands/admin.py:35 src/commands/admin.py:171 src/commands/user.py:295
+msgid "Added"
+msgstr "Qo'shildi"
+
+#: src/commands/admin.py:37
+msgid "This command is not blocked"
+msgstr "Bu buyruq bloklanmagan"
+
+#: src/commands/admin.py:40 src/commands/admin.py:176 src/commands/user.py:299
+msgid "Deleted"
+msgstr "O'chirildi"
+
+#: src/commands/admin.py:46
+msgid "GENDER Changes bot's gender. n neutral, m male, f female"
+msgstr "JINS Botning jinsini o'zgartiradi: n — neytral, m — erkak, f — ayol"
+
+#: src/commands/admin.py:54
+msgid "Gender changed"
+msgstr "Jins o'zgartirildi"
+
+#: src/commands/admin.py:60
+msgid "LANGUAGE Changes bot's language"
+msgstr "TIL Bot tilini o'zgartiradi"
+
+#: src/commands/admin.py:65
+#, python-brace-format
+msgid "Current language: {current_language}. Available languages: {available_languages}"
+msgstr "Joriy til: {current_language}. Mavjud tillar: {available_languages}"
+
+#: src/commands/admin.py:72
+msgid "Incorrect language"
+msgstr "Noto'g'ri til"
+
+#: src/commands/admin.py:75
+msgid "The language has been changed"
+msgstr "Til o'zgartirildi"
+
+#: src/commands/admin.py:81
+msgid "NICKNAME Changes bot's nickname"
+msgstr "TAXALLUS Bot taxallusini o'zgartiradi"
+
+#: src/commands/admin.py:89
+msgid "Nickname changed"
+msgstr "Taxallus o'zgartirildi"
+
+#: src/commands/admin.py:95
+msgid "STATUS Changes bot's status"
+msgstr "STATUS Bot statusini o'zgartiradi"
+
+#: src/commands/admin.py:100
+msgid "Status changed"
+msgstr "Status o'zgartirildi"
+
+#: src/commands/admin.py:106
+msgid "r/f Clears bot's cache. r clears recents, f clears favorites, without an option clears the entire cache"
+msgstr "r/f Bot keshini tozalaydi: r — oxirgi treklar, f — sevimlilar, variantsiz — butun kesh"
+
+#: src/commands/admin.py:114
+msgid "Cache cleared"
+msgstr "Kesh tozalandi"
+
+#: src/commands/admin.py:114
+msgid "Recents cleared"
+msgstr "Oxirgi treklar tozalandi"
+
+#: src/commands/admin.py:115
+msgid "Favorites cleared"
+msgstr "Sevimlilar tozalandi"
+
+#: src/commands/admin.py:121
+msgid "Enables or disables sending of channel messages"
+msgstr "Kanalga xabar yuborishni yoqadi yoki o'chiradi"
+
+#: src/commands/admin.py:126
+msgid "Channel messages enabled"
+msgstr "Kanal xabarlari yoqildi"
+
+#: src/commands/admin.py:126
+msgid "Channel messages disabled"
+msgstr "Kanal xabarlari o'chirildi"
+
+#: src/commands/admin.py:132
+msgid "Join channel. first argument is channel name or id, second argument is password, split argument \" | \", if password is undefined, don't type second argument"
+msgstr "Kanalga kirish. Birinchi argument — kanal nomi yoki ID si, ikkinchisi — parol, ular \" | \" bilan ajratiladi. Parol bo'lmasa ikkinchi argumentni yozmang"
+
+#: src/commands/admin.py:146
+msgid "Locks or unlocks the bot"
+msgstr "Botni qulflaydi yoki qulfdan chiqaradi"
+
+#: src/commands/admin.py:151
+msgid "Locked"
+msgstr "Qulflandi"
+
+#: src/commands/admin.py:151
+msgid "Unlocked"
+msgstr "Qulfdan chiqarildi"
+
+#: src/commands/admin.py:183
+msgid "This user is not in the admin list"
+msgstr "Bu foydalanuvchi adminlar ro'yxatida yo'q"
+
+#: src/commands/admin.py:184
+msgid "+/-USERNAME Manages a list of administrators. +USERNAME adds a user. -USERNAME removes it. Without an option shows the list"
+msgstr "+/-LOGIN Adminlar ro'yxatini boshqaradi. +LOGIN foydalanuvchini qo'shadi, -LOGIN olib tashlaydi. Variantsiz ro'yxatni ko'rsatadi"
+
+#: src/commands/admin.py:192
+msgid "This user is not banned"
+msgstr "Bu foydalanuvchi bloklanmagan"
+
+#: src/commands/admin.py:193
+msgid "+/-USERNAME Manages a list of banned users. +USERNAME adds a user. -USERNAME removes it. Without an option shows the list"
+msgstr "+/-LOGIN Bloklangan foydalanuvchilar ro'yxatini boshqaradi. +LOGIN foydalanuvchini qo'shadi, -LOGIN olib tashlaydi. Variantsiz ro'yxatni ko'rsatadi"
+
+#: src/commands/admin.py:200
+msgid "Enables or disables event handling"
+msgstr "Hodisalarni qayta ishlashni yoqadi yoki o'chiradi"
+
+#: src/commands/admin.py:206
+msgid "Event handling is enabled"
+msgstr "Hodisalarni qayta ishlash yoqildi"
+
+#: src/commands/admin.py:206
+msgid "Event handling is disabled"
+msgstr "Hodisalarni qayta ishlash o'chirildi"
+
+#: src/commands/admin.py:212
+msgid "Saves bot's configuration"
+msgstr "Bot sozlamalarini saqlaydi"
+
+#: src/commands/admin.py:216
+msgid "Configuration saved"
+msgstr "Sozlamalar saqlandi"
+
+#: src/commands/admin.py:222
+msgid "Enables or disables voice transmission"
+msgstr "Ovoz uzatishni yoqadi yoki o'chiradi"
+
+#: src/commands/admin.py:227
+msgid "Voice transmission disabled"
+msgstr "Ovoz uzatish o'chirildi"
+
+#: src/commands/admin.py:233
+msgid "Restarts the bot"
+msgstr "Botni qayta ishga tushiradi"
+
+#: src/commands/admin.py:237
+msgid "Restarting..."
+msgstr "Qayta ishga tushirilmoqda..."
+
+#: src/commands/admin.py:243
+msgid "Quits the bot"
+msgstr "Botni o'chiradi"
+
+#: src/commands/admin.py:247
+msgid "Bye"
+msgstr "Xayr"
+
+#: src/commands/admin.py:253
+msgid "Returns current channel's ID"
+msgstr "Joriy kanal ID sini ko'rsatadi"
+
+#: src/commands/admin.py:262
+msgid "Enables or disables chat mode. When it is on, messages that are not commands are answered by the AI; when it is off, the bot accepts only commands"
+msgstr "Chat rejimini yoqadi yoki o'chiradi. Yoqiq bo'lsa buyruq bo'lmagan xabarlarga AI javob beradi, o'chiq bo'lsa bot faqat buyruqlarni qabul qiladi"
+
+#: src/commands/admin.py:277
+msgid "Chat mode enabled"
+msgstr "Chat rejimi yoqildi"
+
+#: src/commands/admin.py:277
+msgid "Chat mode disabled"
+msgstr "Chat rejimi o'chirildi"
+
+#: src/commands/admin.py:283
+msgid "USERNAME PASSWORD [admin] Creates a user account on the TeamTalk server. Add admin to create an administrator"
+msgstr "LOGIN PAROL [admin] TeamTalk serverida akkaunt yaratadi. Oxiriga admin yozilsa — administrator akkaunti"
+
+#: src/commands/admin.py:297
+msgid "USERNAME Deletes a user account from the TeamTalk server"
+msgstr "LOGIN TeamTalk serveridagi akkauntni o'chiradi"
+
+#: src/commands/admin.py:309
+msgid "Shows user accounts of the TeamTalk server"
+msgstr "TeamTalk serveridagi akkauntlar ro'yxatini ko'rsatadi"
+
+#: src/commands/admin.py:318
+msgid "TEXT Sends a broadcast message to all users of the server"
+msgstr "MATN Serverdagi barcha foydalanuvchilarga umumiy xabar yuboradi"
+
+#: src/commands/admin.py:330
+msgid "USER Kicks a user from the server. USER is a nickname, username or #ID"
+msgstr "FOYDALANUVCHI Foydalanuvchini serverdan chiqaradi. FOYDALANUVCHI — taxallus, login yoki #ID"
+
+#: src/commands/admin.py:341
+msgid "USER Bans a user by IP address and username and kicks them from the server. USER is a nickname, username or #ID"
+msgstr "FOYDALANUVCHI Foydalanuvchini IP manzil va login bo'yicha ban qiladi va serverdan chiqaradi. FOYDALANUVCHI — taxallus, login yoki #ID"
+
+#: src/commands/admin.py:353
+msgid "IP/USERNAME Removes a server ban. Without an argument shows the ban list"
+msgstr "IP/LOGIN Serverdagi banni olib tashlaydi. Argumentsiz — banlar ro'yxati"
+
+#: src/commands/admin.py:364
+msgid "NAME URL Adds a radio to the radio library"
+msgstr "NOM HAVOLA Radio kutubxonasiga radio qo'shadi"
+
+#: src/commands/admin.py:371
+#, python-brace-format
+msgid "Radio added: {}"
+msgstr "Radio qo'shildi: {}"
+
+#: src/commands/admin.py:377
+msgid "NAME|NUMBER Removes a radio from the radio library"
+msgstr "NOM|RAQAM Radioni kutubxonadan olib tashlaydi"
+
+#: src/commands/admin.py:382
+#, python-brace-format
+msgid "Radio removed: {}"
+msgstr "Radio olib tashlandi: {}"
+
+#: src/commands/user.py:9 src/player/mpv_player.py:51
+msgid "Single Track"
+msgstr "Bitta trek"
+
+#: src/commands/user.py:10 src/player/mpv_player.py:52
+msgid "Repeat Track"
+msgstr "Trekni takrorlash"
+
+#: src/commands/user.py:11 src/player/mpv_player.py:53
+msgid "Track list"
+msgstr "Treklar ro'yxati"
+
+#: src/commands/user.py:12 src/player/mpv_player.py:54
+msgid "Repeat track list"
+msgstr "Ro'yxatni takrorlash"
+
+#: src/commands/user.py:13 src/player/mpv_player.py:55
+msgid "Random"
+msgstr "Tasodifiy"
+
+#: src/commands/user.py:32
+msgid "Shows command help"
+msgstr "Buyruqlar yordamini ko'rsatadi"
+
+#: src/commands/user.py:40
+msgid "Shows information about the bot"
+msgstr "Bot haqida ma'lumot"
+
+#: src/commands/user.py:43
+msgid ""
+"TeamTalk AI Agent: a media bot with Gemini chat.\n"
+"Author: Asilbek Keldibekov"
+msgstr ""
+"TeamTalk AI Agent: Gemini bilan suhbatlashadigan media bot.\n"
+"Muallif: Asilbek Keldibekov"
+
+#: src/commands/user.py:49
+msgid "QUERY Plays tracks found for the query. If no query is given, plays or pauses current track"
+msgstr "SO'ROV So'rov bo'yicha topilgan treklarni ijro etadi. So'rovsiz — joriy trekni pauza qiladi yoki davom ettiradi"
+
+#: src/commands/user.py:60
+#, python-brace-format
+msgid "{nickname} requested {request}"
+msgstr "{nickname} so'radi: {request}"
+
+#: src/commands/user.py:62 src/commands/user.py:78 src/commands/user.py:302
+#: src/commands/user.py:350 src/commands/user.py:369
+#, python-brace-format
+msgid "Playing {}"
+msgstr "Ijro etilmoqda: {}"
+
+#: src/commands/user.py:67
+msgid "URL Plays a stream from a given URL"
+msgstr "HAVOLA Berilgan havoladan oqimni ijro etadi"
+
+#: src/commands/user.py:76
+#, python-brace-format
+msgid "{nickname} requested playing from a URL"
+msgstr "{nickname} havoladan ijro etishni so'radi"
+
+#: src/commands/user.py:83
+msgid "Stops playback"
+msgstr "Ijroni to'xtatadi"
+
+#: src/commands/user.py:87
+#, python-brace-format
+msgid "{nickname} stopped playback"
+msgstr "{nickname} ijroni to'xtatdi"
+
+#: src/commands/user.py:88
+msgid "Playback stopped"
+msgstr "Ijro to'xtatildi"
+
+#: src/commands/user.py:93
+msgid "Pauses playback"
+msgstr "Ijroni pauza qiladi"
+
+#: src/commands/user.py:104
+msgid "Resumes playback"
+msgstr "Ijroni davom ettiradi"
+
+#: src/commands/user.py:115
+#, python-brace-format
+msgid "VOLUME Sets the volume to a value between 0 and {max_volume}. If no volume is specified, the current volume level is displayed"
+msgstr "OVOZ Ovoz balandligini 0 dan {max_volume} gacha belgilaydi. Qiymatsiz — joriy ovoz darajasini ko'rsatadi"
+
+#: src/commands/user.py:154
+#, python-brace-format
+msgid "STEP Seeks current track backward. the default step is {seek_step} seconds"
+msgstr "QADAM Joriy trekni orqaga suradi. Standart qadam — {seek_step} soniya"
+
+#: src/commands/user.py:159
+#, python-brace-format
+msgid "STEP Seeks current track forward. the default step is {seek_step} seconds"
+msgstr "QADAM Joriy trekni oldinga suradi. Standart qadam — {seek_step} soniya"
+
+#: src/commands/user.py:164
+msgid "Plays next track"
+msgstr "Keyingi trekni ijro etadi"
+
+#: src/commands/user.py:168 src/commands/user.py:177 src/commands/user.py:189
+#, python-brace-format
+msgid "Playing {} {}"
+msgstr "Ijro etilmoqda: {} {}"
+
+#: src/commands/user.py:173
+msgid "Plays previous track"
+msgstr "Oldingi trekni ijro etadi"
+
+#: src/commands/user.py:182
+msgid "NUMBER Selects track by number from the list of current results. Without a number shows the list"
+msgstr "RAQAM Joriy natijalar ro'yxatidan trekni raqami bo'yicha tanlaydi. Raqamsiz — ro'yxatni ko'rsatadi"
+
+#: src/commands/user.py:194
+msgid "MODE Sets the playback mode. If no mode is specified, the current mode and a list of modes are displayed"
+msgstr "REJIM Ijro rejimini belgilaydi. Rejimsiz — joriy rejim va rejimlar ro'yxatini ko'rsatadi"
+
+#: src/commands/user.py:202 src/player/mpv_player.py:647
+msgid "Incorrect mode"
+msgstr "Noto'g'ri rejim"
+
+#: src/commands/user.py:204
+#, python-brace-format
+msgid "Current mode: {mode}"
+msgstr "Joriy rejim: {mode}"
+
+#: src/commands/user.py:209
+msgid "SERVICE Selects the service to play from, sv SERVICE h returns additional help. If no service is specified, the current service and a list of available services are displayed"
+msgstr "PROVAYDER Ijro manbasini tanlaydi; sv PROVAYDER h — qo'shimcha yordam. Provayder ko'rsatilmasa — joriy provayder va mavjudlari ro'yxati"
+
+#: src/commands/user.py:221
+#, python-brace-format
+msgid ""
+"Unknown service.\n"
+"{}"
+msgstr ""
+"Noma'lum provayder.\n"
+"{}"
+
+#: src/commands/user.py:223
+msgid "This service has no additional help"
+msgstr "Bu provayder uchun qo'shimcha yordam yo'q"
+
+#: src/commands/user.py:226
+#, python-brace-format
+msgid ""
+"Error: {error}\n"
+"{service} is disabled"
+msgstr ""
+"Xato: {error}\n"
+"{service} o'chirilgan"
+
+#: src/commands/user.py:228 src/player/services.py:374
+#, python-brace-format
+msgid "{service} is disabled"
+msgstr "{service} o'chirilgan"
+
+#: src/commands/user.py:232
+#, python-brace-format
+msgid ""
+"Current service: {}\n"
+"Warning: {}"
+msgstr ""
+"Joriy provayder: {}\n"
+"Ogohlantirish: {}"
+
+#: src/commands/user.py:233
+#, python-brace-format
+msgid "Current service: {}"
+msgstr "Joriy provayder: {}"
+
+#: src/commands/user.py:238
+msgid "SPEED Sets playback speed from 0.25 to 4. If no speed is given, shows current speed"
+msgstr "TEZLIK Ijro tezligini 0.25 dan 4 gacha belgilaydi. Qiymatsiz — joriy tezlikni ko'rsatadi"
+
+#: src/commands/user.py:244 src/commands/user.py:249
+#, python-brace-format
+msgid "Current rate: {}"
+msgstr "Joriy tezlik: {}"
+
+#: src/commands/user.py:254
+msgid "TONES Changes the key of the track in tones: pt 1 raises it by one tone, pt 0.5 by a half tone, pt -1 lowers it by one tone, pt 0 restores the original. From -6 to 6 in steps of 0.5. +/- before the number changes the current key. Without a value shows the current key"
+msgstr "TON Trek tonini ton birligida o'zgartiradi: pt 1 — bir ton ko'taradi, pt 0.5 — yarim ton, pt -1 — bir ton pasaytiradi, pt 0 — asl tonga qaytaradi. -6 dan 6 gacha, qadam 0.5. Raqam oldidagi +/- joriy tonni o'zgartiradi. Qiymatsiz — joriy ton"
+
+#: src/commands/user.py:277
+msgid "Key: original"
+msgstr "Ton: asl"
+
+#: src/commands/user.py:278
+#, python-brace-format
+msgid "Key: {} (in half tones: {})"
+msgstr "Ton: {} (yarim tonlarda: {})"
+
+#: src/commands/user.py:283
+msgid "+/-NUMBER Manages favorite tracks. + adds the current track to favorites. - removes a track requested from favorites. If a number is specified after +/-, adds/removes a track with that number"
+msgstr "+/-RAQAM Sevimli treklarni boshqaradi. + joriy trekni sevimlilarga qo'shadi, - uni sevimlilardan olib tashlaydi. +/- dan keyin raqam yozilsa, shu raqamli trek qo'shiladi/o'chiriladi. Faqat raqam — sevimlidagi trekni ijro etadi"
+
+#: src/commands/user.py:289
+msgid "This command is not available for guest users"
+msgstr "Bu buyruq mehmon foydalanuvchilar uchun mavjud emas"
+
+#: src/commands/user.py:295
+msgid "This track is already in favorites"
+msgstr "Bu trek allaqachon sevimlilarda"
+
+#: src/commands/user.py:311
+msgid "Gets a direct link to the current track"
+msgstr "Joriy trekning havolasini beradi"
+
+#: src/commands/user.py:319
+msgid "Shows the radio library. Select the radio service with sv radio and play a radio with p NAME"
+msgstr "Radio kutubxonasini ko'rsatadi. sv radio bilan radio provayderini tanlang va p NOM bilan radioni qo'ying"
+
+#: src/commands/user.py:325
+msgid "The radio list is empty"
+msgstr "Radiolar ro'yxati bo'sh"
+
+#: src/commands/user.py:326
+#, python-brace-format
+msgid "Radios ({}):"
+msgstr "Radiolar ({}):"
+
+#: src/commands/user.py:332
+msgid "[mp4] Downloads the current track as mp3 and uploads it to the channel. dl mp4 downloads the video (YouTube only)"
+msgstr "[mp4] Joriy trekni mp3 qilib yuklab, kanalga joylaydi. dl mp4 — videoni yuklaydi (faqat YouTube)"
+
+#: src/commands/user.py:344
+msgid "NUMBER Plays a track with  the given number from a list of recent tracks. Without a number shows recent tracks"
+msgstr "RAQAM Oxirgi treklar ro'yxatidan shu raqamli trekni ijro etadi. Raqamsiz — oxirgi treklarni ko'rsatadi"
+
+#: src/commands/user.py:359
+msgid "QUERY Adds a track to the queue. Queued tracks are played after the current one, before the rest of the list. If nothing is playing, plays it at once"
+msgstr "SO'ROV Trekni navbatga qo'shadi. Navbatdagi treklar joriy trekdan keyin, ro'yxatdan oldin ijro etiladi. Hech narsa ijro etilmasa — darhol qo'yadi"
+
+#: src/commands/user.py:370
+#, python-brace-format
+msgid "{nickname} added to the queue: {title}"
+msgstr "{nickname} navbatga qo'shdi: {title}"
+
+#: src/commands/user.py:372
+#, python-brace-format
+msgid "Added to the queue ({position}): {title}"
+msgstr "Navbatga qo'shildi ({position}): {title}"
+
+#: src/commands/user.py:377
+msgid "Shows the queue"
+msgstr "Navbatni ko'rsatadi"
+
+#: src/commands/user.py:382
+msgid "The queue is empty"
+msgstr "Navbat bo'sh"
+
+#: src/commands/user.py:383
+msgid "Queue:"
+msgstr "Navbat:"
+
+#: src/commands/user.py:388
+msgid "NUMBER Removes a track from the queue. Without a number clears the queue"
+msgstr "RAQAM Trekni navbatdan olib tashlaydi. Raqamsiz — navbatni tozalaydi"
+
+#: src/commands/user.py:393
+#, python-brace-format
+msgid "Removed from the queue: {}"
+msgstr "Navbatdan olib tashlandi: {}"
+
+#: src/commands/user.py:395
+msgid "The queue is cleared"
+msgstr "Navbat tozalandi"
+
+#: src/commands/user.py:400
+msgid "Shows what is playing now"
+msgstr "Hozir nima ijro etilayotganini ko'rsatadi"
+
+#: src/commands/user.py:408
+msgid "Clears the AI chat history"
+msgstr "AI bilan suhbat tarixini tozalaydi"
+
+#: src/commands/user.py:412
+msgid "Chat history cleared"
+msgstr "Suhbat tarixi tozalandi"
+
+#: src/commands/user.py:417
+msgid "Shows connection and player status"
+msgstr "Ulanish va pleyer holatini ko'rsatadi"
+
+#: src/commands/user.py:425
+msgid "Shows numbered sound output and input devices for SOUND_OUTPUT_DEVICE and SOUND_INPUT_DEVICE in .env"
+msgstr ".env dagi SOUND_OUTPUT_DEVICE va SOUND_INPUT_DEVICE uchun raqamlangan chiqish va kirish qurilmalarini ko'rsatadi"
+
+#: src/commands/user.py:454
+#, python-brace-format
+msgid ""
+"Current mode: {current_mode}\n"
+"{modes}"
+msgstr ""
+"Joriy rejim: {current_mode}\n"
+"{modes}"
+
+#: src/commands/user.py:469
+#, python-brace-format
+msgid "{} (Warning: {})"
+msgstr "{} (Ogohlantirish: {})"
+
+#: src/commands/user.py:472
+#, python-brace-format
+msgid ""
+"Current service: {current_service}\n"
+"Available:\n"
+"{available_services}\n"
+"send sv SERVICE h for additional help"
+msgstr ""
+"Joriy provayder: {current_service}\n"
+"Mavjudlari:\n"
+"{available_services}\n"
+"qo'shimcha yordam uchun sv PROVAYDER h yuboring"
+
+#: src/commands/user.py:481
+msgid "Recent tracks"
+msgstr "Oxirgi treklar"
+
+#: src/commands/user.py:481
+msgid "Favorites"
+msgstr "Sevimlilar"
+
+#: src/player/library.py:97 src/player/mpv_player.py:339
+#: src/player/mpv_player.py:418 src/player/mpv_player.py:787
+#: src/player/mpv_player.py:799 src/player/mpv_player.py:826
+msgid "Out of list"
+msgstr "Ro'yxatda bunday raqam yo'q"
+
+#: src/player/manager.py:61 src/player/proc.py:150 src/player/proc.py:156
+#: src/player/proc.py:160
+msgid "The player did not start"
+msgstr "Pleyer ishga tushmadi"
+
+#: src/player/mpv_player.py:247
+msgid "Incorrect key"
+msgstr "Noto'g'ri ton"
+
+#: src/player/mpv_player.py:254
+#, python-brace-format
+msgid "Cannot change the key: {}"
+msgstr "Tonni o'zgartirib bo'lmadi: {}"
+
+#: src/player/mpv_player.py:284 src/player/mpv_player.py:591
+msgid "Cancelled"
+msgstr "Bekor qilindi"
+
+#: src/player/mpv_player.py:405
+msgid "No previous track"
+msgstr "Oldingi trek yo'q"
+
+#: src/player/mpv_player.py:405
+msgid "No next track"
+msgstr "Keyingi trek yo'q"
+
+#: src/player/mpv_player.py:416
+msgid "Incorrect number"
+msgstr "Noto'g'ri raqam"
+
+#: src/player/mpv_player.py:587 src/player/services.py:459
+#: src/player/youtube.py:215
+#, python-brace-format
+msgid "Cannot open the stream: {}"
+msgstr "Oqimni ochib bo'lmadi: {}"
+
+#: src/player/mpv_player.py:594
+msgid "The stream did not start in time"
+msgstr "Oqim o'z vaqtida boshlanmadi"
+
+#: src/player/mpv_player.py:667
+msgid "Seeking does not work for radio"
+msgstr "Radioda oldinga/orqaga surish ishlamaydi"
+
+#: src/player/mpv_player.py:671
+msgid "Cannot seek here"
+msgstr "Bu yerda surib bo'lmaydi"
+
+#: src/player/mpv_player.py:678
+msgid "Speed must be from 0.25 to 4"
+msgstr "Tezlik 0.25 dan 4 gacha bo'lishi kerak"
+
+#: src/player/mpv_player.py:776
+msgid "URL is not available"
+msgstr "Havola ochilmadi"
+
+#: src/player/mpv_player.py:808
+msgid "Local files cannot be added to favorites"
+msgstr "Mahalliy fayllarni sevimlilarga qo'shib bo'lmaydi"
+
+#: src/player/mpv_player.py:818
+msgid "This track is not in favorites"
+msgstr "Bu trek sevimlilarda yo'q"
+
+#: src/player/proc.py:198 src/player/proc.py:230
+msgid "The player crashed and will be restarted, please try again"
+msgstr "Pleyer ishdan chiqdi va qayta ishga tushiriladi, yana urinib ko'ring"
+
+#: src/player/proc.py:246
+msgid "The player did not respond in time"
+msgstr "Pleyer o'z vaqtida javob bermadi"
+
+#: src/player/radio.py:179 src/player/services.py:441
+msgid "Incorrect protocol"
+msgstr "Noto'g'ri protokol"
+
+#: src/player/radio.py:181
+#, python-brace-format
+msgid "This radio is already in the list: {}"
+msgstr "Bu radio ro'yxatda allaqachon bor: {}"
+
+#: src/player/radio.py:201
+#, python-brace-format
+msgid "Several radios match, be more precise: {}"
+msgstr "Bir nechta radio mos keldi, aniqroq yozing: {}"
+
+#: src/player/radio.py:205 src/player/services.py:300
+#, python-brace-format
+msgid "This radio is not in the list: {}"
+msgstr "Bu radio ro'yxatda yo'q: {}"
+
+#: src/player/radio.py:208
+#, python-brace-format
+msgid "This radio is in a shared playlist file, remove it on the server: {}"
+msgstr "Bu radio umumiy playlist faylida, uni serverda o'chiring: {}"
+
+#: src/player/services.py:57
+msgid "This service does not support search"
+msgstr "Bu provayder qidiruvni qo'llamaydi"
+
+#: src/player/services.py:60 src/player/services.py:181
+#: src/player/services.py:266 src/player/services.py:413
+msgid "Cannot process stream URL"
+msgstr "Oqim havolasini qayta ishlab bo'lmadi"
+
+#: src/player/services.py:93
+msgid "YouTube search. You can also send a video or playlist link to p or u. Other sites supported by yt-dlp (SoundCloud, Bandcamp and so on) work through u."
+msgstr "YouTube qidiruvi. p yoki u ga video yoki playlist havolasini ham yuborish mumkin. yt-dlp qo'llaydigan boshqa saytlar (SoundCloud, Bandcamp va h.k.) u orqali ishlaydi."
+
+#: src/player/services.py:135
+msgid "VK audio. Needs VK_TOKEN in .env. Links to a user, group, playlist or single audio work through u."
+msgstr "VK audio. .env da VK_TOKEN kerak. Foydalanuvchi, guruh, playlist yoki bitta audio havolasi u orqali ishlaydi."
+
+#: src/player/services.py:145 src/player/services.py:219
+#: src/player/services.py:224
+msgid "Token is not provided"
+msgstr "Token berilmagan"
+
+#: src/player/services.py:150 src/player/services.py:213
+#, python-brace-format
+msgid "Library is not installed: {}"
+msgstr "Kutubxona o'rnatilmagan: {}"
+
+#: src/player/services.py:171 src/player/services.py:245
+#: src/player/services.py:393 src/player/services.py:438
+msgid "Nothing is found for your query"
+msgstr "So'rovingiz bo'yicha hech narsa topilmadi"
+
+#: src/player/services.py:201
+msgid "Yandex Music. Without YANDEX_MUSIC_TOKEN only 30 second previews are available. Album, artist, playlist and track links work through u."
+msgstr "Yandex Music. YANDEX_MUSIC_TOKEN bo'lmasa faqat 30 soniyalik parchalar ochiladi. Albom, ijrochi, playlist va trek havolalari u orqali ishlaydi."
+
+#: src/player/services.py:226
+msgid "You don't have Yandex Plus"
+msgstr "Sizda Yandex Plus yo'q"
+
+#: src/player/services.py:285
+msgid "Radio library. p NAME plays a radio from the list (by name, part of the name or frequency), rl shows the list. Links are hidden, gl, dl, sf and sb do not work for radio."
+msgstr "Radio kutubxonasi. p NOM ro'yxatdagi radioni qo'yadi (nomi, nom bo'lagi yoki chastotasi bo'yicha), rl — ro'yxat. Havolalar yashirin, radioda gl, dl, sf va sb ishlamaydi."
+
+#: src/player/services.py:347
+msgid "Disabled in settings"
+msgstr "Sozlamalarda o'chirilgan"
+
+#: src/player/services.py:365
+msgid "Unknown service"
+msgstr "Noma'lum provayder"
+
+#: src/player/services.py:391
+msgid "The selected service is currently unavailable"
+msgstr "Tanlangan provayder hozir ishlamayapti"
+
+#: src/player/services.py:440
+msgid "The path cannot be found"
+msgstr "Bu yo'l topilmadi"
+
+#: src/player/services.py:453
+msgid "The service did not respond in time"
+msgstr "Provayder o'z vaqtida javob bermadi"
+

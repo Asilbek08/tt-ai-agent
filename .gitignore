@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+logs/
+data/
+sdk/
+*.dll
+*.mo
+event_handlers.py
+youtube-cookies.txt
+*.cookies.txt

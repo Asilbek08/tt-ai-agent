@@ -1,0 +1,8 @@
+libmpv2
+p7zip-full
+python3-venv
+python3-pip
+pulseaudio
+pulseaudio-utils
+curl
+xz-utils

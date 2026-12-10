@@ -1,0 +1,1007 @@
+# Indonesian (Indonesia) translations for TTMediaBot.
+# Copyright (C) 2022 TTMediaBot-team
+# This file is distributed under the same license as the TTMediaBot project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: TT AI Agent\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-10 23:13+0500\n"
+"PO-Revision-Date: 2022-04-15 20:17+0700\n"
+"Last-Translator: \n"
+"Language: id_ID\n"
+"Language-Team: Infinity Art And Technology\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: src/bot.py:278 src/commands/user.py:57 src/commands/user.py:110
+#, python-brace-format
+msgid "Playing: {track_name}"
+msgstr "Memutar: {track_name}."
+
+#: src/bot.py:280 src/commands/user.py:56 src/commands/user.py:99
+#, python-brace-format
+msgid "Paused: {track_name}"
+msgstr "dijeda: {track_name}."
+
+#: src/bot.py:282 src/commands/admin.py:226
+msgid "Voice transmission enabled"
+msgstr "Aktifasi suara diaktifkan."
+
+#: src/bot.py:489
+msgid "This channel does not exist"
+msgstr "Saluran ini tidak ada."
+
+#: src/bot.py:493
+#, python-brace-format
+msgid "Error joining channel: {error}"
+msgstr "Terjadi kesalahan saat bergabung dengan saluran: {error}."
+
+#: src/bot.py:498
+msgid "Joined the channel"
+msgstr ""
+
+#: src/bot.py:526 src/bot.py:534 src/bot.py:543 src/bot.py:605 src/bot.py:623
+#: src/bot.py:667 src/bot.py:856 src/bot.py:954 src/bot.py:999 src/bot.py:1055
+#: src/bot.py:1070 src/bot.py:1073 src/bot.py:1088 src/commands/__init__.py:100
+#: src/commands/user.py:466 src/player/proc.py:95 src/player/proc.py:189
+#: src/player/services.py:159 src/player/services.py:217
+#: src/player/services.py:357
+#, python-brace-format
+msgid "Error: {}"
+msgstr "Kesalahan: {}."
+
+#: src/bot.py:528
+#, python-brace-format
+msgid "Account {} created"
+msgstr "Akun {} dibuat"
+
+#: src/bot.py:536
+#, python-brace-format
+msgid "Account {} deleted"
+msgstr "Akun {} dihapus"
+
+#: src/bot.py:546 src/bot.py:639 src/commands/admin.py:23
+#: src/commands/admin.py:163 src/commands/user.py:305 src/commands/user.py:353
+#: src/commands/user.py:480 src/player/mpv_player.py:413
+#: src/player/mpv_player.py:785 src/player/mpv_player.py:824
+msgid "The list is empty"
+msgstr "Daftar kosong."
+
+#: src/bot.py:547
+#, python-brace-format
+msgid "Accounts ({}): {}"
+msgstr "Akun ({}): {}"
+
+#: src/bot.py:596
+#, python-brace-format
+msgid "User not found: {}"
+msgstr "Pengguna tidak ditemukan: {}"
+
+#: src/bot.py:598
+#, python-brace-format
+msgid "Several users match, be more precise: {}"
+msgstr "Beberapa pengguna cocok, tulis lebih tepat: {}"
+
+#: src/bot.py:600
+#, python-brace-format
+msgid "Server administrators cannot be kicked or banned: {}"
+msgstr "Administrator server tidak dapat dikeluarkan atau diblokir: {}"
+
+#: src/bot.py:608
+#, python-brace-format
+msgid "{} is banned and kicked from the server"
+msgstr "{} diblokir dan dikeluarkan dari server"
+
+#: src/bot.py:609
+#, python-brace-format
+msgid "{} is kicked from the server"
+msgstr "{} dikeluarkan dari server"
+
+#: src/bot.py:640
+#, python-brace-format
+msgid "Bans ({}):"
+msgstr "Blokir ({}):"
+
+#: src/bot.py:654
+#, python-brace-format
+msgid "No ban found for {}"
+msgstr "Blokir untuk {} tidak ditemukan"
+
+#: src/bot.py:669
+#, python-brace-format
+msgid "Ban removed: {}"
+msgstr "Blokir dihapus: {}"
+
+#: src/bot.py:677
+msgid "Broadcast message sent"
+msgstr "Pesan siaran terkirim"
+
+#: src/bot.py:738 src/commands/__init__.py:88
+#, python-brace-format
+msgid "Unknown command. Send \"{prefix}h\" for help."
+msgstr ""
+
+#: src/bot.py:750 src/commands/__init__.py:106
+msgid "You are banned"
+msgstr "Anda dilarang."
+
+#: src/bot.py:754 src/commands/__init__.py:110
+msgid "Bot is locked"
+msgstr "Bot dikunci."
+
+#: src/bot.py:898 src/commands/user.py:58 src/commands/user.py:73
+msgid "Searching..."
+msgstr "Mencari..."
+
+#: src/bot.py:957 src/commands/user.py:124 src/commands/user.py:128
+#, python-brace-format
+msgid "Volume: {}"
+msgstr "Volume: {}"
+
+#: src/bot.py:958
+#, python-brace-format
+msgid "Mode: {}"
+msgstr ""
+
+#: src/bot.py:959
+#, python-brace-format
+msgid "Service: {}"
+msgstr ""
+
+#: src/bot.py:961
+#, python-brace-format
+msgid "Speed: {}"
+msgstr ""
+
+#: src/bot.py:963
+#, python-brace-format
+msgid "Key: {}"
+msgstr "Nada: {}"
+
+#: src/bot.py:965 src/bot.py:1027 src/commands/user.py:98
+#: src/commands/user.py:109 src/player/mpv_player.py:402
+#: src/player/mpv_player.py:665 src/player/mpv_player.py:746
+#: src/player/mpv_player.py:754 src/player/mpv_player.py:771
+#: src/player/mpv_player.py:803 src/player/mpv_player.py:815
+msgid "Nothing is playing"
+msgstr "Tidak ada yang diputar."
+
+#: src/bot.py:966
+msgid "Playing"
+msgstr ""
+
+#: src/bot.py:966
+msgid "Paused"
+msgstr ""
+
+#: src/bot.py:971
+msgid "live stream"
+msgstr ""
+
+#: src/bot.py:974
+#, python-brace-format
+msgid "Requested by: {}"
+msgstr ""
+
+#: src/bot.py:976
+#, python-brace-format
+msgid "In queue: {}"
+msgstr "Dalam antrean: {}"
+
+#: src/bot.py:984
+msgid "yes"
+msgstr ""
+
+#: src/bot.py:984
+msgid "no"
+msgstr ""
+
+#: src/bot.py:986
+#, python-brace-format
+msgid "Connected: {}"
+msgstr ""
+
+#: src/bot.py:987
+#, python-brace-format
+msgid "In channel: {}"
+msgstr ""
+
+#: src/bot.py:988
+#, python-brace-format
+msgid "Transmitting: {}"
+msgstr ""
+
+#: src/bot.py:989
+#, python-brace-format
+msgid "Language: {}"
+msgstr ""
+
+#: src/bot.py:990
+#, python-brace-format
+msgid "AI model: {}"
+msgstr ""
+
+#: src/bot.py:1004
+msgid "Output devices:"
+msgstr "Perangkat keluaran:"
+
+#: src/bot.py:1005
+msgid "Input devices:"
+msgstr "Perangkat masukan:"
+
+#: src/bot.py:1024 src/bot.py:1064
+msgid "Cannot upload file to channel"
+msgstr "Tidak dapat mengunggah file ke saluran."
+
+#: src/bot.py:1029 src/player/mpv_player.py:774 src/player/services.py:310
+msgid "This is not allowed for radio"
+msgstr "Ini tidak diizinkan untuk radio"
+
+#: src/bot.py:1031
+msgid "Live streams cannot be downloaded"
+msgstr "Streaming langsung tidak dapat diunduh."
+
+#: src/bot.py:1033
+msgid "Video can be downloaded only from YouTube"
+msgstr "Video hanya dapat diunduh dari YouTube"
+
+#: src/bot.py:1036
+msgid "Downloading video..."
+msgstr "Mengunduh video..."
+
+#: src/bot.py:1036
+msgid "Downloading..."
+msgstr "Mengunduh..."
+
+#: src/bot.py:1079
+#, python-brace-format
+msgid "Uploaded: {}"
+msgstr ""
+
+#: src/commands/__init__.py:108
+msgid "You are not in bot's channel"
+msgstr "Anda tidak berada di saluran bot."
+
+#: src/commands/__init__.py:112
+msgid "This command is blocked"
+msgstr "Perintah ini diblokir."
+
+#: src/commands/__init__.py:121 src/player/proc.py:89
+msgid "Unknown command"
+msgstr "Perintah tidak diketahui."
+
+#: src/commands/__init__.py:125
+msgid "Admin commands:"
+msgstr ""
+
+#: src/commands/__init__.py:127
+#, python-brace-format
+msgid "Commands can be written with or without {prefix}."
+msgstr "Perintah dapat ditulis dengan atau tanpa {prefix}."
+
+#: src/commands/__init__.py:129
+msgid "Other messages are answered by the AI."
+msgstr "Pesan lainnya dijawab oleh AI."
+
+#: src/commands/admin.py:16
+msgid "+/-COMMAND Blocks or unblocks commands. +COMMAND adds command to the blocklist. -COMMAND removes from it. Without a command shows the blocklist"
+msgstr "+/-Perintah Memblokir atau membuka blokir perintah. +Perintah tambahkan perintah ke daftar blokir. -Perintah hapus perintah dari daftar perintah. Tanpa argumen apapun, tampilkan daftar blokir."
+
+#: src/commands/admin.py:32
+msgid "This command is already added"
+msgstr "Perintah ini sudah ditambahkan."
+
+#: src/commands/admin.py:35 src/commands/admin.py:171 src/commands/user.py:295
+msgid "Added"
+msgstr "Ditambahkan."
+
+#: src/commands/admin.py:37
+msgid "This command is not blocked"
+msgstr "Perintah ini tidak diblokir."
+
+#: src/commands/admin.py:40 src/commands/admin.py:176 src/commands/user.py:299
+msgid "Deleted"
+msgstr "Dihapus."
+
+#: src/commands/admin.py:46
+msgid "GENDER Changes bot's gender. n neutral, m male, f female"
+msgstr "JENIS KELAMIN Mengubah jenis kelamin bot. n netral, m laki-laki, f perempuan."
+
+#: src/commands/admin.py:54
+msgid "Gender changed"
+msgstr ""
+
+#: src/commands/admin.py:60
+msgid "LANGUAGE Changes bot's language"
+msgstr "Bahasa ubah bahasa bot."
+
+#: src/commands/admin.py:65
+#, python-brace-format
+msgid "Current language: {current_language}. Available languages: {available_languages}"
+msgstr "Bahasa saat ini: {current_language}. Bahasa yang tersedia: {available_languages}."
+
+#: src/commands/admin.py:72
+msgid "Incorrect language"
+msgstr "Bahasa tidak tersedia."
+
+#: src/commands/admin.py:75
+msgid "The language has been changed"
+msgstr "Bahasa telah diubah."
+
+#: src/commands/admin.py:81
+msgid "NICKNAME Changes bot's nickname"
+msgstr "NAMA PANGGILAN ubah nama panggilan bot."
+
+#: src/commands/admin.py:89
+msgid "Nickname changed"
+msgstr ""
+
+#: src/commands/admin.py:95
+msgid "STATUS Changes bot's status"
+msgstr "STATUS ubah status bot."
+
+#: src/commands/admin.py:100
+msgid "Status changed"
+msgstr ""
+
+#: src/commands/admin.py:106
+msgid "r/f Clears bot's cache. r clears recents, f clears favorites, without an option clears the entire cache"
+msgstr "r/f Membersihkan cache bot. r hapus daftar terbaru, f hapus daftar favorit, tanpa argumen apapun hapus seluruh cache."
+
+#: src/commands/admin.py:114
+msgid "Cache cleared"
+msgstr "Seluruh daftar cache dibersihkan."
+
+#: src/commands/admin.py:114
+msgid "Recents cleared"
+msgstr "Daftar cache terbaru dibersihkan."
+
+#: src/commands/admin.py:115
+msgid "Favorites cleared"
+msgstr "Daftar cache favorit dibersihkan."
+
+#: src/commands/admin.py:121
+msgid "Enables or disables sending of channel messages"
+msgstr "Mengaktifkan atau menonaktifkan mengirim pesan teks ke saluran."
+
+#: src/commands/admin.py:126
+msgid "Channel messages enabled"
+msgstr "Pesan teks ke saluran diaktifkan."
+
+#: src/commands/admin.py:126
+msgid "Channel messages disabled"
+msgstr "Pesan teks ke saluran dinonaktifkan."
+
+#: src/commands/admin.py:132
+msgid "Join channel. first argument is channel name or id, second argument is password, split argument \" | \", if password is undefined, don't type second argument"
+msgstr "Gabung dengan saluran. argumen pertama adalah nama atau ID saluran, argumen kedua adalah kata sandi, Setiap argumen dipisahkan oleh tanda garis fertikal (|), jika kata sandi tidak ditentukan, jangan ketik argumen kedua."
+
+#: src/commands/admin.py:146
+msgid "Locks or unlocks the bot"
+msgstr "Kunci atau buka kunci bot."
+
+#: src/commands/admin.py:151
+msgid "Locked"
+msgstr "Terkunci."
+
+#: src/commands/admin.py:151
+msgid "Unlocked"
+msgstr "Tidak terkunci."
+
+#: src/commands/admin.py:183
+msgid "This user is not in the admin list"
+msgstr "Pengguna ini tidak ada dalam daftar administrator."
+
+#: src/commands/admin.py:184
+msgid "+/-USERNAME Manages a list of administrators. +USERNAME adds a user. -USERNAME removes it. Without an option shows the list"
+msgstr "+/-NAMAPENGGUNA Kelola daftar administrator. +NAMAPENGGUNA tambahkan pengguna ke daftar administrator. -NAMAPENGGUNA hapus dari daftar administrator. Tampa argumen apapun tampilkan daftar administrator."
+
+#: src/commands/admin.py:192
+msgid "This user is not banned"
+msgstr "Pengguna ini tidak dilarang."
+
+#: src/commands/admin.py:193
+msgid "+/-USERNAME Manages a list of banned users. +USERNAME adds a user. -USERNAME removes it. Without an option shows the list"
+msgstr "+/-NAMAPENGGUNA KELOLA daftar pengguna yang dilarang. +NAMAPENGGUNA tambahkan pengguna ke daftar pengguna yang dilarang. -NAMAPENGGUNA hapus dari daftar pengguna yang dilarang. Tanpa argumen apapun tampilkan daftar pengguna yang dilarang."
+
+#: src/commands/admin.py:200
+msgid "Enables or disables event handling"
+msgstr "Mengaktifkan atau menonaktifkan penanganan acara."
+
+#: src/commands/admin.py:206
+msgid "Event handling is enabled"
+msgstr "Penanganan acara diaktifkan."
+
+#: src/commands/admin.py:206
+msgid "Event handling is disabled"
+msgstr "Penanganan acara dinonaktifkan."
+
+#: src/commands/admin.py:212
+msgid "Saves bot's configuration"
+msgstr "Simpan konfigurasi bot."
+
+#: src/commands/admin.py:216
+msgid "Configuration saved"
+msgstr "Konfigurasi disimpan."
+
+#: src/commands/admin.py:222
+msgid "Enables or disables voice transmission"
+msgstr "Mengaktifkan atau menonaktifkan aktifasi suara."
+
+#: src/commands/admin.py:227
+msgid "Voice transmission disabled"
+msgstr "Aktifasi suara dinonaktifkan."
+
+#: src/commands/admin.py:233
+msgid "Restarts the bot"
+msgstr "Mulai ulang bot."
+
+#: src/commands/admin.py:237
+msgid "Restarting..."
+msgstr ""
+
+#: src/commands/admin.py:243
+msgid "Quits the bot"
+msgstr "Tutup bot."
+
+#: src/commands/admin.py:247
+msgid "Bye"
+msgstr ""
+
+#: src/commands/admin.py:253
+msgid "Returns current channel's ID"
+msgstr ""
+
+#: src/commands/admin.py:262
+msgid "Enables or disables chat mode. When it is on, messages that are not commands are answered by the AI; when it is off, the bot accepts only commands"
+msgstr "Mengaktifkan atau menonaktifkan mode obrolan. Jika aktif, pesan yang bukan perintah dijawab oleh AI; jika nonaktif, bot hanya menerima perintah"
+
+#: src/commands/admin.py:277
+msgid "Chat mode enabled"
+msgstr "Mode obrolan diaktifkan"
+
+#: src/commands/admin.py:277
+msgid "Chat mode disabled"
+msgstr "Mode obrolan dinonaktifkan"
+
+#: src/commands/admin.py:283
+msgid "USERNAME PASSWORD [admin] Creates a user account on the TeamTalk server. Add admin to create an administrator"
+msgstr "NAMAPENGGUNA KATASANDI [admin] Membuat akun pengguna di server TeamTalk. Tambahkan admin untuk membuat administrator"
+
+#: src/commands/admin.py:297
+msgid "USERNAME Deletes a user account from the TeamTalk server"
+msgstr "NAMAPENGGUNA Menghapus akun pengguna dari server TeamTalk"
+
+#: src/commands/admin.py:309
+msgid "Shows user accounts of the TeamTalk server"
+msgstr "Menampilkan akun pengguna server TeamTalk"
+
+#: src/commands/admin.py:318
+msgid "TEXT Sends a broadcast message to all users of the server"
+msgstr "TEKS Mengirim pesan siaran ke semua pengguna server"
+
+#: src/commands/admin.py:330
+msgid "USER Kicks a user from the server. USER is a nickname, username or #ID"
+msgstr "PENGGUNA Mengeluarkan pengguna dari server. PENGGUNA adalah nama panggilan, nama pengguna, atau #ID"
+
+#: src/commands/admin.py:341
+msgid "USER Bans a user by IP address and username and kicks them from the server. USER is a nickname, username or #ID"
+msgstr "PENGGUNA Memblokir pengguna berdasarkan alamat IP dan nama pengguna lalu mengeluarkannya dari server. PENGGUNA adalah nama panggilan, nama pengguna, atau #ID"
+
+#: src/commands/admin.py:353
+msgid "IP/USERNAME Removes a server ban. Without an argument shows the ban list"
+msgstr "IP/NAMAPENGGUNA Menghapus blokir server. Tanpa argumen menampilkan daftar blokir"
+
+#: src/commands/admin.py:364
+msgid "NAME URL Adds a radio to the radio library"
+msgstr "NAMA URL Menambahkan radio ke pustaka radio"
+
+#: src/commands/admin.py:371
+#, python-brace-format
+msgid "Radio added: {}"
+msgstr "Radio ditambahkan: {}"
+
+#: src/commands/admin.py:377
+msgid "NAME|NUMBER Removes a radio from the radio library"
+msgstr "NAMA|NOMOR Menghapus radio dari pustaka radio"
+
+#: src/commands/admin.py:382
+#, python-brace-format
+msgid "Radio removed: {}"
+msgstr "Radio dihapus: {}"
+
+#: src/commands/user.py:9 src/player/mpv_player.py:51
+msgid "Single Track"
+msgstr "Trek tunggal"
+
+#: src/commands/user.py:10 src/player/mpv_player.py:52
+msgid "Repeat Track"
+msgstr "Ulangi trek"
+
+#: src/commands/user.py:11 src/player/mpv_player.py:53
+msgid "Track list"
+msgstr "Daftar trek"
+
+#: src/commands/user.py:12 src/player/mpv_player.py:54
+msgid "Repeat track list"
+msgstr "Ulangi daftar trek"
+
+#: src/commands/user.py:13 src/player/mpv_player.py:55
+msgid "Random"
+msgstr "Acak"
+
+#: src/commands/user.py:32
+msgid "Shows command help"
+msgstr "Tampilkan bantuan perintah."
+
+#: src/commands/user.py:40
+msgid "Shows information about the bot"
+msgstr "Tampilkan informasi tentang bot."
+
+#: src/commands/user.py:43
+msgid ""
+"TeamTalk AI Agent: a media bot with Gemini chat.\n"
+"Author: Asilbek Keldibekov"
+msgstr ""
+"TeamTalk AI Agent: bot media dengan obrolan Gemini.\n"
+"Pembuat: Asilbek Keldibekov"
+
+#: src/commands/user.py:49
+msgid "QUERY Plays tracks found for the query. If no query is given, plays or pauses current track"
+msgstr "KUERI Memutar trek yang ditemukan untuk kueri. Jika tidak ada kueri yang diberikan, putar atau jeda trek saat ini."
+
+#: src/commands/user.py:60
+#, python-brace-format
+msgid "{nickname} requested {request}"
+msgstr "{nickname} meminta {request}."
+
+#: src/commands/user.py:62 src/commands/user.py:78 src/commands/user.py:302
+#: src/commands/user.py:350 src/commands/user.py:369
+#, python-brace-format
+msgid "Playing {}"
+msgstr "Memutar {}."
+
+#: src/commands/user.py:67
+msgid "URL Plays a stream from a given URL"
+msgstr "URL Memutar aliran dari URL tertentu."
+
+#: src/commands/user.py:76
+#, python-brace-format
+msgid "{nickname} requested playing from a URL"
+msgstr "{nickname} meminta pemutaran dari URL."
+
+#: src/commands/user.py:83
+msgid "Stops playback"
+msgstr "Hentikan pemutaran."
+
+#: src/commands/user.py:87
+#, python-brace-format
+msgid "{nickname} stopped playback"
+msgstr "{nickname} menghentikan pemutaran."
+
+#: src/commands/user.py:88
+msgid "Playback stopped"
+msgstr ""
+
+#: src/commands/user.py:93
+msgid "Pauses playback"
+msgstr ""
+
+#: src/commands/user.py:104
+msgid "Resumes playback"
+msgstr ""
+
+#: src/commands/user.py:115
+#, python-brace-format
+msgid "VOLUME Sets the volume to a value between 0 and {max_volume}. If no volume is specified, the current volume level is displayed"
+msgstr "VOLUME Menyetel volume ke nilai antara 0 dan {max_volume}. Jika tidak ada volume yang ditentukan, level volume saat ini ditampilkan."
+
+#: src/commands/user.py:154
+#, python-brace-format
+msgid "STEP Seeks current track backward. the default step is {seek_step} seconds"
+msgstr "Mundur {seek_step} detik."
+
+#: src/commands/user.py:159
+#, python-brace-format
+msgid "STEP Seeks current track forward. the default step is {seek_step} seconds"
+msgstr "Maju {seek_step} detik."
+
+#: src/commands/user.py:164
+msgid "Plays next track"
+msgstr "Putar trek berikutnya."
+
+#: src/commands/user.py:168 src/commands/user.py:177 src/commands/user.py:189
+#, python-brace-format
+msgid "Playing {} {}"
+msgstr "Memutar {} {}."
+
+#: src/commands/user.py:173
+msgid "Plays previous track"
+msgstr "Putar trek sebelumnya."
+
+#: src/commands/user.py:182
+msgid "NUMBER Selects track by number from the list of current results. Without a number shows the list"
+msgstr ""
+
+#: src/commands/user.py:194
+msgid "MODE Sets the playback mode. If no mode is specified, the current mode and a list of modes are displayed"
+msgstr "MODE Mengatur mode pemutaran. Jika tidak ada mode yang ditentukan, mode saat ini dan daftar mode akan ditampilkan."
+
+#: src/commands/user.py:202 src/player/mpv_player.py:647
+msgid "Incorrect mode"
+msgstr ""
+
+#: src/commands/user.py:204
+#, python-brace-format
+msgid "Current mode: {mode}"
+msgstr "Mode saat ini: {mode}."
+
+#: src/commands/user.py:209
+msgid "SERVICE Selects the service to play from, sv SERVICE h returns additional help. If no service is specified, the current service and a list of available services are displayed"
+msgstr "LAYANAN Memilih layanan untuk digunakan, sv LAYANAN h TAMPILKAN bantuan tambahan. Jika tidak ada layanan yang ditentukan, layanan saat ini dan daftar layanan yang tersedia akan ditampilkan."
+
+#: src/commands/user.py:221
+#, python-brace-format
+msgid ""
+"Unknown service.\n"
+"{}"
+msgstr ""
+"Layanan tidak dikenal.\n"
+"{}"
+
+#: src/commands/user.py:223
+msgid "This service has no additional help"
+msgstr "Layanan ini tidak memiliki bantuan tambahan."
+
+#: src/commands/user.py:226
+#, python-brace-format
+msgid ""
+"Error: {error}\n"
+"{service} is disabled"
+msgstr ""
+"Kesalahan: {error}\n"
+"{service} dinonaktifkan."
+
+#: src/commands/user.py:228 src/player/services.py:374
+#, python-brace-format
+msgid "{service} is disabled"
+msgstr "{service} dinonaktifkan."
+
+#: src/commands/user.py:232
+#, python-brace-format
+msgid ""
+"Current service: {}\n"
+"Warning: {}"
+msgstr ""
+"Layanan saat ini: {}\n"
+"Peringatan: {}"
+
+#: src/commands/user.py:233
+#, python-brace-format
+msgid "Current service: {}"
+msgstr "Layanan saat ini: {}."
+
+#: src/commands/user.py:238
+msgid "SPEED Sets playback speed from 0.25 to 4. If no speed is given, shows current speed"
+msgstr "KECEPATAN Mengatur kecepatan pemutaran dari 0,25 hingga 4. Jika tidak ada kecepatan yang ditetapkan, tampilkan kecepatan saat ini."
+
+#: src/commands/user.py:244 src/commands/user.py:249
+#, python-brace-format
+msgid "Current rate: {}"
+msgstr "Kecepatan saat ini: {}."
+
+#: src/commands/user.py:254
+msgid "TONES Changes the key of the track in tones: pt 1 raises it by one tone, pt 0.5 by a half tone, pt -1 lowers it by one tone, pt 0 restores the original. From -6 to 6 in steps of 0.5. +/- before the number changes the current key. Without a value shows the current key"
+msgstr "NADA Mengubah nada trek dalam satuan nada: pt 1 menaikkan satu nada, pt 0.5 setengah nada, pt -1 menurunkan satu nada, pt 0 mengembalikan ke asli. Dari -6 hingga 6 dengan langkah 0.5. +/- sebelum angka mengubah nada saat ini. Tanpa nilai menampilkan nada saat ini"
+
+#: src/commands/user.py:277
+msgid "Key: original"
+msgstr "Nada: asli"
+
+#: src/commands/user.py:278
+#, python-brace-format
+msgid "Key: {} (in half tones: {})"
+msgstr "Nada: {} (dalam setengah nada: {})"
+
+#: src/commands/user.py:283
+msgid "+/-NUMBER Manages favorite tracks. + adds the current track to favorites. - removes a track requested from favorites. If a number is specified after +/-, adds/removes a track with that number"
+msgstr "+/-NOMOR kelola trek favorit. + tambahkan trek saat ini ke daftar favorit. -NOMOR hapus trek yang diminta dari daftar favorit. Jika nomor ditentukan setelah +/-, tambahkan/hapus trek dengan nomor itu."
+
+#: src/commands/user.py:289
+msgid "This command is not available for guest users"
+msgstr "Perintah ini tidak tersedia untuk pengguna guest."
+
+#: src/commands/user.py:295
+msgid "This track is already in favorites"
+msgstr ""
+
+#: src/commands/user.py:311
+msgid "Gets a direct link to the current track"
+msgstr "Dapatkan tautan langsung ke trek saat ini."
+
+#: src/commands/user.py:319
+msgid "Shows the radio library. Select the radio service with sv radio and play a radio with p NAME"
+msgstr "Menampilkan pustaka radio. Pilih layanan radio dengan sv radio dan putar radio dengan p NAMA"
+
+#: src/commands/user.py:325
+msgid "The radio list is empty"
+msgstr "Daftar radio kosong"
+
+#: src/commands/user.py:326
+#, python-brace-format
+msgid "Radios ({}):"
+msgstr "Radio ({}):"
+
+#: src/commands/user.py:332
+msgid "[mp4] Downloads the current track as mp3 and uploads it to the channel. dl mp4 downloads the video (YouTube only)"
+msgstr "[mp4] Mengunduh trek saat ini sebagai mp3 dan mengunggahnya ke saluran. dl mp4 mengunduh video (hanya YouTube)"
+
+#: src/commands/user.py:344
+msgid "NUMBER Plays a track with  the given number from a list of recent tracks. Without a number shows recent tracks"
+msgstr "NOMOR PUTAR trek dengan nomor tertentu dari daftar trek terbaru. Tanpa nomor TAMPILKAN DAFTAR trek terbaru."
+
+#: src/commands/user.py:359
+msgid "QUERY Adds a track to the queue. Queued tracks are played after the current one, before the rest of the list. If nothing is playing, plays it at once"
+msgstr "KUERI Menambahkan trek ke antrean. Trek dalam antrean diputar setelah trek saat ini, sebelum sisa daftar. Jika tidak ada yang diputar, langsung memutarnya"
+
+#: src/commands/user.py:370
+#, python-brace-format
+msgid "{nickname} added to the queue: {title}"
+msgstr "{nickname} menambahkan ke antrean: {title}"
+
+#: src/commands/user.py:372
+#, python-brace-format
+msgid "Added to the queue ({position}): {title}"
+msgstr "Ditambahkan ke antrean ({position}): {title}"
+
+#: src/commands/user.py:377
+msgid "Shows the queue"
+msgstr "Menampilkan antrean"
+
+#: src/commands/user.py:382
+msgid "The queue is empty"
+msgstr "Antrean kosong"
+
+#: src/commands/user.py:383
+msgid "Queue:"
+msgstr "Antrean:"
+
+#: src/commands/user.py:388
+msgid "NUMBER Removes a track from the queue. Without a number clears the queue"
+msgstr "NOMOR Menghapus trek dari antrean. Tanpa nomor mengosongkan antrean"
+
+#: src/commands/user.py:393
+#, python-brace-format
+msgid "Removed from the queue: {}"
+msgstr "Dihapus dari antrean: {}"
+
+#: src/commands/user.py:395
+msgid "The queue is cleared"
+msgstr "Antrean dikosongkan"
+
+#: src/commands/user.py:400
+msgid "Shows what is playing now"
+msgstr ""
+
+#: src/commands/user.py:408
+msgid "Clears the AI chat history"
+msgstr ""
+
+#: src/commands/user.py:412
+msgid "Chat history cleared"
+msgstr ""
+
+#: src/commands/user.py:417
+msgid "Shows connection and player status"
+msgstr ""
+
+#: src/commands/user.py:425
+msgid "Shows numbered sound output and input devices for SOUND_OUTPUT_DEVICE and SOUND_INPUT_DEVICE in .env"
+msgstr "Menampilkan perangkat keluaran dan masukan bernomor untuk SOUND_OUTPUT_DEVICE dan SOUND_INPUT_DEVICE di .env"
+
+#: src/commands/user.py:454
+#, python-brace-format
+msgid ""
+"Current mode: {current_mode}\n"
+"{modes}"
+msgstr ""
+"Mode saat ini: {current_mode}\n"
+"{modes}"
+
+#: src/commands/user.py:469
+#, python-brace-format
+msgid "{} (Warning: {})"
+msgstr "{} (Peringatan: {})."
+
+#: src/commands/user.py:472
+#, python-brace-format
+msgid ""
+"Current service: {current_service}\n"
+"Available:\n"
+"{available_services}\n"
+"send sv SERVICE h for additional help"
+msgstr ""
+"Layanan saat ini: {current_service}\n"
+"Tersedia:\n"
+"{available_services}\n"
+"kirim sv LAYANAN h untuk bantuan tambahan."
+
+#: src/commands/user.py:481
+msgid "Recent tracks"
+msgstr ""
+
+#: src/commands/user.py:481
+msgid "Favorites"
+msgstr ""
+
+#: src/player/library.py:97 src/player/mpv_player.py:339
+#: src/player/mpv_player.py:418 src/player/mpv_player.py:787
+#: src/player/mpv_player.py:799 src/player/mpv_player.py:826
+msgid "Out of list"
+msgstr "Daftar terlampaui."
+
+#: src/player/manager.py:61 src/player/proc.py:150 src/player/proc.py:156
+#: src/player/proc.py:160
+msgid "The player did not start"
+msgstr ""
+
+#: src/player/mpv_player.py:247
+msgid "Incorrect key"
+msgstr "Nada tidak valid"
+
+#: src/player/mpv_player.py:254
+#, python-brace-format
+msgid "Cannot change the key: {}"
+msgstr "Tidak dapat mengubah nada: {}"
+
+#: src/player/mpv_player.py:284 src/player/mpv_player.py:591
+msgid "Cancelled"
+msgstr ""
+
+#: src/player/mpv_player.py:405
+msgid "No previous track"
+msgstr "Tidak ada trek sebelumnya."
+
+#: src/player/mpv_player.py:405
+msgid "No next track"
+msgstr "Tidak ada trek berikutnya."
+
+#: src/player/mpv_player.py:416
+msgid "Incorrect number"
+msgstr "Nomor salah."
+
+#: src/player/mpv_player.py:587 src/player/services.py:459
+#: src/player/youtube.py:215
+#, python-brace-format
+msgid "Cannot open the stream: {}"
+msgstr ""
+
+#: src/player/mpv_player.py:594
+msgid "The stream did not start in time"
+msgstr ""
+
+#: src/player/mpv_player.py:667
+msgid "Seeking does not work for radio"
+msgstr "Menggeser posisi tidak berfungsi untuk radio"
+
+#: src/player/mpv_player.py:671
+msgid "Cannot seek here"
+msgstr ""
+
+#: src/player/mpv_player.py:678
+msgid "Speed must be from 0.25 to 4"
+msgstr ""
+
+#: src/player/mpv_player.py:776
+msgid "URL is not available"
+msgstr "URL tidak tersedia."
+
+#: src/player/mpv_player.py:808
+msgid "Local files cannot be added to favorites"
+msgstr ""
+
+#: src/player/mpv_player.py:818
+msgid "This track is not in favorites"
+msgstr "Lagu ini tidak ada di daftar favorit."
+
+#: src/player/proc.py:198 src/player/proc.py:230
+msgid "The player crashed and will be restarted, please try again"
+msgstr ""
+
+#: src/player/proc.py:246
+msgid "The player did not respond in time"
+msgstr ""
+
+#: src/player/radio.py:179 src/player/services.py:441
+msgid "Incorrect protocol"
+msgstr "Protokol salah."
+
+#: src/player/radio.py:181
+#, python-brace-format
+msgid "This radio is already in the list: {}"
+msgstr "Radio ini sudah ada di daftar: {}"
+
+#: src/player/radio.py:201
+#, python-brace-format
+msgid "Several radios match, be more precise: {}"
+msgstr "Beberapa radio cocok, tulis lebih tepat: {}"
+
+#: src/player/radio.py:205 src/player/services.py:300
+#, python-brace-format
+msgid "This radio is not in the list: {}"
+msgstr "Radio ini tidak ada di daftar: {}"
+
+#: src/player/radio.py:208
+#, python-brace-format
+msgid "This radio is in a shared playlist file, remove it on the server: {}"
+msgstr "Radio ini ada di file playlist bersama, hapus di server: {}"
+
+#: src/player/services.py:57
+msgid "This service does not support search"
+msgstr ""
+
+#: src/player/services.py:60 src/player/services.py:181
+#: src/player/services.py:266 src/player/services.py:413
+msgid "Cannot process stream URL"
+msgstr "Tidak dapat memproses URL streaming."
+
+#: src/player/services.py:93
+msgid "YouTube search. You can also send a video or playlist link to p or u. Other sites supported by yt-dlp (SoundCloud, Bandcamp and so on) work through u."
+msgstr ""
+
+#: src/player/services.py:135
+msgid "VK audio. Needs VK_TOKEN in .env. Links to a user, group, playlist or single audio work through u."
+msgstr ""
+
+#: src/player/services.py:145 src/player/services.py:219
+#: src/player/services.py:224
+msgid "Token is not provided"
+msgstr "Token tidak disediakan."
+
+#: src/player/services.py:150 src/player/services.py:213
+#, python-brace-format
+msgid "Library is not installed: {}"
+msgstr ""
+
+#: src/player/services.py:171 src/player/services.py:245
+#: src/player/services.py:393 src/player/services.py:438
+msgid "Nothing is found for your query"
+msgstr "Tidak ada yang ditemukan untuk kueri Anda."
+
+#: src/player/services.py:201
+msgid "Yandex Music. Without YANDEX_MUSIC_TOKEN only 30 second previews are available. Album, artist, playlist and track links work through u."
+msgstr ""
+
+#: src/player/services.py:226
+msgid "You don't have Yandex Plus"
+msgstr "Anda tidak memiliki Yandex Plus."
+
+#: src/player/services.py:285
+msgid "Radio library. p NAME plays a radio from the list (by name, part of the name or frequency), rl shows the list. Links are hidden, gl, dl, sf and sb do not work for radio."
+msgstr "Pustaka radio. p NAMA memutar radio dari daftar (berdasarkan nama, bagian nama, atau frekuensi), rl menampilkan daftar. Tautan disembunyikan; gl, dl, sf, dan sb tidak berfungsi untuk radio."
+
+#: src/player/services.py:347
+msgid "Disabled in settings"
+msgstr ""
+
+#: src/player/services.py:365
+msgid "Unknown service"
+msgstr ""
+
+#: src/player/services.py:391
+msgid "The selected service is currently unavailable"
+msgstr "Layanan yang dipilih saat ini tidak tersedia."
+
+#: src/player/services.py:440
+msgid "The path cannot be found"
+msgstr "Path tidak dapat ditemukan."
+
+#: src/player/services.py:453
+msgid "The service did not respond in time"
+msgstr ""
+

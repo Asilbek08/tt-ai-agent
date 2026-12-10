@@ -1,0 +1,1012 @@
+# Russian translations for TTMediaBot.
+# Copyright (C) 2023 TTMediaBot-team
+# This file is distributed under the same license as the TTMediaBot project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: TT AI Agent\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-10 23:13+0500\n"
+"PO-Revision-Date: 2024-01-18 16:31+0100\n"
+"Last-Translator: Гумеров Амир Эдуардович <gumerov.amir.e@gmail.com>\n"
+"Language: hu\n"
+"Language-Team: TTMediaBot's developers, Nikolett Till\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: src/bot.py:278 src/commands/user.py:57 src/commands/user.py:110
+#, python-brace-format
+msgid "Playing: {track_name}"
+msgstr "Lejátszás: {track_name}"
+
+#: src/bot.py:280 src/commands/user.py:56 src/commands/user.py:99
+#, python-brace-format
+msgid "Paused: {track_name}"
+msgstr "Szüneteltetve: {track_name}"
+
+#: src/bot.py:282 src/commands/admin.py:226
+msgid "Voice transmission enabled"
+msgstr "Hangaktiválás engedélyezve"
+
+#: src/bot.py:489
+msgid "This channel does not exist"
+msgstr "Ez a csatorna nem létezik"
+
+#: src/bot.py:493
+#, python-brace-format
+msgid "Error joining channel: {error}"
+msgstr "Hiba a csatornához való csatlakozás közben: {error}"
+
+#: src/bot.py:498
+msgid "Joined the channel"
+msgstr ""
+
+#: src/bot.py:526 src/bot.py:534 src/bot.py:543 src/bot.py:605 src/bot.py:623
+#: src/bot.py:667 src/bot.py:856 src/bot.py:954 src/bot.py:999 src/bot.py:1055
+#: src/bot.py:1070 src/bot.py:1073 src/bot.py:1088 src/commands/__init__.py:100
+#: src/commands/user.py:466 src/player/proc.py:95 src/player/proc.py:189
+#: src/player/services.py:159 src/player/services.py:217
+#: src/player/services.py:357
+#, python-brace-format
+msgid "Error: {}"
+msgstr "Hiba: {}"
+
+#: src/bot.py:528
+#, python-brace-format
+msgid "Account {} created"
+msgstr "{} fiók létrehozva"
+
+#: src/bot.py:536
+#, python-brace-format
+msgid "Account {} deleted"
+msgstr "{} fiók törölve"
+
+#: src/bot.py:546 src/bot.py:639 src/commands/admin.py:23
+#: src/commands/admin.py:163 src/commands/user.py:305 src/commands/user.py:353
+#: src/commands/user.py:480 src/player/mpv_player.py:413
+#: src/player/mpv_player.py:785 src/player/mpv_player.py:824
+msgid "The list is empty"
+msgstr "A lista üres"
+
+#: src/bot.py:547
+#, python-brace-format
+msgid "Accounts ({}): {}"
+msgstr "Fiókok ({}): {}"
+
+#: src/bot.py:596
+#, python-brace-format
+msgid "User not found: {}"
+msgstr "Felhasználó nem található: {}"
+
+#: src/bot.py:598
+#, python-brace-format
+msgid "Several users match, be more precise: {}"
+msgstr "Több felhasználó is egyezik, pontosíts: {}"
+
+#: src/bot.py:600
+#, python-brace-format
+msgid "Server administrators cannot be kicked or banned: {}"
+msgstr "A szerver adminisztrátorai nem rúghatók ki és nem tilthatók ki: {}"
+
+#: src/bot.py:608
+#, python-brace-format
+msgid "{} is banned and kicked from the server"
+msgstr "{} kitiltva és kirúgva a szerverről"
+
+#: src/bot.py:609
+#, python-brace-format
+msgid "{} is kicked from the server"
+msgstr "{} kirúgva a szerverről"
+
+#: src/bot.py:640
+#, python-brace-format
+msgid "Bans ({}):"
+msgstr "Kitiltások ({}):"
+
+#: src/bot.py:654
+#, python-brace-format
+msgid "No ban found for {}"
+msgstr "Nem található kitiltás ehhez: {}"
+
+#: src/bot.py:669
+#, python-brace-format
+msgid "Ban removed: {}"
+msgstr "Kitiltás feloldva: {}"
+
+#: src/bot.py:677
+msgid "Broadcast message sent"
+msgstr "Körüzenet elküldve"
+
+#: src/bot.py:738 src/commands/__init__.py:88
+#, python-brace-format
+msgid "Unknown command. Send \"{prefix}h\" for help."
+msgstr ""
+
+#: src/bot.py:750 src/commands/__init__.py:106
+msgid "You are banned"
+msgstr "Tiltva vagy"
+
+#: src/bot.py:754 src/commands/__init__.py:110
+msgid "Bot is locked"
+msgstr "A bot zárolva van"
+
+#: src/bot.py:898 src/commands/user.py:58 src/commands/user.py:73
+msgid "Searching..."
+msgstr "Keresés..."
+
+#: src/bot.py:957 src/commands/user.py:124 src/commands/user.py:128
+#, python-brace-format
+msgid "Volume: {}"
+msgstr "Hangerő: {}"
+
+#: src/bot.py:958
+#, python-brace-format
+msgid "Mode: {}"
+msgstr ""
+
+#: src/bot.py:959
+#, python-brace-format
+msgid "Service: {}"
+msgstr ""
+
+#: src/bot.py:961
+#, python-brace-format
+msgid "Speed: {}"
+msgstr ""
+
+#: src/bot.py:963
+#, python-brace-format
+msgid "Key: {}"
+msgstr "Hangnem: {}"
+
+#: src/bot.py:965 src/bot.py:1027 src/commands/user.py:98
+#: src/commands/user.py:109 src/player/mpv_player.py:402
+#: src/player/mpv_player.py:665 src/player/mpv_player.py:746
+#: src/player/mpv_player.py:754 src/player/mpv_player.py:771
+#: src/player/mpv_player.py:803 src/player/mpv_player.py:815
+msgid "Nothing is playing"
+msgstr "Semmi nincs lejátszás alatt"
+
+#: src/bot.py:966
+msgid "Playing"
+msgstr ""
+
+#: src/bot.py:966
+msgid "Paused"
+msgstr ""
+
+#: src/bot.py:971
+msgid "live stream"
+msgstr ""
+
+#: src/bot.py:974
+#, python-brace-format
+msgid "Requested by: {}"
+msgstr ""
+
+#: src/bot.py:976
+#, python-brace-format
+msgid "In queue: {}"
+msgstr "Sorban: {}"
+
+#: src/bot.py:984
+msgid "yes"
+msgstr ""
+
+#: src/bot.py:984
+msgid "no"
+msgstr ""
+
+#: src/bot.py:986
+#, python-brace-format
+msgid "Connected: {}"
+msgstr ""
+
+#: src/bot.py:987
+#, python-brace-format
+msgid "In channel: {}"
+msgstr ""
+
+#: src/bot.py:988
+#, python-brace-format
+msgid "Transmitting: {}"
+msgstr ""
+
+#: src/bot.py:989
+#, python-brace-format
+msgid "Language: {}"
+msgstr ""
+
+#: src/bot.py:990
+#, python-brace-format
+msgid "AI model: {}"
+msgstr ""
+
+#: src/bot.py:1004
+msgid "Output devices:"
+msgstr "Kimeneti eszközök:"
+
+#: src/bot.py:1005
+msgid "Input devices:"
+msgstr "Bemeneti eszközök:"
+
+#: src/bot.py:1024 src/bot.py:1064
+msgid "Cannot upload file to channel"
+msgstr "Ezt a fájlt nem lehet feltölteni"
+
+#: src/bot.py:1029 src/player/mpv_player.py:774 src/player/services.py:310
+msgid "This is not allowed for radio"
+msgstr "Rádiónál ez nem engedélyezett"
+
+#: src/bot.py:1031
+msgid "Live streams cannot be downloaded"
+msgstr "Élő adásokat nem lehet letölteni"
+
+#: src/bot.py:1033
+msgid "Video can be downloaded only from YouTube"
+msgstr "Videó csak a YouTube-ról tölthető le"
+
+#: src/bot.py:1036
+msgid "Downloading video..."
+msgstr "Videó letöltése..."
+
+#: src/bot.py:1036
+msgid "Downloading..."
+msgstr "Letöltés..."
+
+#: src/bot.py:1079
+#, python-brace-format
+msgid "Uploaded: {}"
+msgstr ""
+
+#: src/commands/__init__.py:108
+msgid "You are not in bot's channel"
+msgstr "Nem tartózkodsz a bottal egy csatornában"
+
+#: src/commands/__init__.py:112
+msgid "This command is blocked"
+msgstr "Tiltott parancs"
+
+#: src/commands/__init__.py:121 src/player/proc.py:89
+msgid "Unknown command"
+msgstr "Ismeretlen parancs"
+
+#: src/commands/__init__.py:125
+msgid "Admin commands:"
+msgstr ""
+
+#: src/commands/__init__.py:127
+#, python-brace-format
+msgid "Commands can be written with or without {prefix}."
+msgstr "A parancsok {prefix} előtaggal és anélkül is írhatók."
+
+#: src/commands/__init__.py:129
+msgid "Other messages are answered by the AI."
+msgstr "A többi üzenetre a mesterséges intelligencia válaszol."
+
+#: src/commands/admin.py:16
+msgid "+/-COMMAND Blocks or unblocks commands. +COMMAND adds command to the blocklist. -COMMAND removes from it. Without a command shows the blocklist"
+msgstr "+/-PARANCS letiltja vagy feloldja a parancsokat. +PARANCS hozzáadja a parancsot a tiltólistához, a -PARANCS pedig eltávolítja azt. Paraméterek nélkül a tiltólistát mutatja"
+
+#: src/commands/admin.py:32
+msgid "This command is already added"
+msgstr "Ez a parancs már hozzá van adva"
+
+#: src/commands/admin.py:35 src/commands/admin.py:171 src/commands/user.py:295
+msgid "Added"
+msgstr "Hozzáadva"
+
+#: src/commands/admin.py:37
+msgid "This command is not blocked"
+msgstr "Ez a parancs nincs letiltva"
+
+#: src/commands/admin.py:40 src/commands/admin.py:176 src/commands/user.py:299
+msgid "Deleted"
+msgstr "Törölve"
+
+#: src/commands/admin.py:46
+msgid "GENDER Changes bot's gender. n neutral, m male, f female"
+msgstr "NEM Megválltoztatja a bot nemét. N semleges, m férfi, f nő"
+
+#: src/commands/admin.py:54
+msgid "Gender changed"
+msgstr ""
+
+#: src/commands/admin.py:60
+msgid "LANGUAGE Changes bot's language"
+msgstr "NYELV Megváltoztatja a bot nyelvét"
+
+#: src/commands/admin.py:65
+#, python-brace-format
+msgid "Current language: {current_language}. Available languages: {available_languages}"
+msgstr "Jelenlegi nyelv: {current_language}. Elérhető nyelvek: {available_languages}"
+
+#: src/commands/admin.py:72
+msgid "Incorrect language"
+msgstr "Ismeretlen nyelv"
+
+#: src/commands/admin.py:75
+msgid "The language has been changed"
+msgstr "A nyelv sikeresen megváltoztatva"
+
+#: src/commands/admin.py:81
+msgid "NICKNAME Changes bot's nickname"
+msgstr "BECENÉV Megváltoztatja a bot becenevét"
+
+#: src/commands/admin.py:89
+msgid "Nickname changed"
+msgstr ""
+
+#: src/commands/admin.py:95
+msgid "STATUS Changes bot's status"
+msgstr "STÁTUSZ Megváltoztatja a bot státuszát"
+
+#: src/commands/admin.py:100
+msgid "Status changed"
+msgstr ""
+
+#: src/commands/admin.py:106
+msgid "r/f Clears bot's cache. r clears recents, f clears favorites, without an option clears the entire cache"
+msgstr "r/f Törli a bot memóriájában található adatokat. Az r kitörli a nemrégiben lejátszott tartalmat, az f a kedvenceket távolítja el, konkrét paraméter hiányában az egész gyorsítótár törlődik"
+
+#: src/commands/admin.py:114
+msgid "Cache cleared"
+msgstr "Gyorsítótár törölve"
+
+#: src/commands/admin.py:114
+msgid "Recents cleared"
+msgstr "Legutóbbiak törölve"
+
+#: src/commands/admin.py:115
+msgid "Favorites cleared"
+msgstr "Kedvencek törölve"
+
+#: src/commands/admin.py:121
+msgid "Enables or disables sending of channel messages"
+msgstr "A csatornaüzenetek küldésének engedélyezése vagy letiltása"
+
+#: src/commands/admin.py:126
+msgid "Channel messages enabled"
+msgstr "Csatornaüzenetek engedélyezve"
+
+#: src/commands/admin.py:126
+msgid "Channel messages disabled"
+msgstr "Csatornaüzenetek letiltva"
+
+#: src/commands/admin.py:132
+msgid "Join channel. first argument is channel name or id, second argument is password, split argument \" | \", if password is undefined, don't type second argument"
+msgstr "Csatlakozás egy csatornához. Első szempontként add meg a csatorna nevét vagy azonosítóját, ezután írd be a jelszót, a két paramétert függőleges vonallal | válaszd el. Ha a jelszó ismeretlen, vagy nem létezik, második paramétert ne írj be"
+
+#: src/commands/admin.py:146
+msgid "Locks or unlocks the bot"
+msgstr "Zárolja vagy feloldja a botot"
+
+#: src/commands/admin.py:151
+msgid "Locked"
+msgstr "Zárolva"
+
+#: src/commands/admin.py:151
+msgid "Unlocked"
+msgstr "Feloldva"
+
+#: src/commands/admin.py:183
+msgid "This user is not in the admin list"
+msgstr "Ez a felhasználó nem szerepel az adminisztrátor listán"
+
+#: src/commands/admin.py:184
+msgid "+/-USERNAME Manages a list of administrators. +USERNAME adds a user. -USERNAME removes it. Without an option shows the list"
+msgstr "+/-FELHASZNÁLÓNÉV Kezeli az adminisztrátorok listáját. +FELHASZNÁLÓNÉV felhasználó hozzáadása. -FELHASZNÁLÓNÉV felhasználó eltávolítása. Paraméterek nélkül a listát mutatja"
+
+#: src/commands/admin.py:192
+msgid "This user is not banned"
+msgstr "Ez a felhasználó nincs tiltva"
+
+#: src/commands/admin.py:193
+msgid "+/-USERNAME Manages a list of banned users. +USERNAME adds a user. -USERNAME removes it. Without an option shows the list"
+msgstr "+/-FELHASZNÁLÓNÉV Kezeli a tiltott felhasználók listáját. +FELHASZNÁLÓNÉV felhasználó hozzáadása. -FELHASZNÁLÓNÉV felhasználó eltávolítása. Paraméterek nélkül a listát mutatja"
+
+#: src/commands/admin.py:200
+msgid "Enables or disables event handling"
+msgstr "Az eseménykezelés engedélyezése vagy letiltása"
+
+#: src/commands/admin.py:206
+msgid "Event handling is enabled"
+msgstr "Eseménykezelés engedélyezve"
+
+#: src/commands/admin.py:206
+msgid "Event handling is disabled"
+msgstr "Eseménykezelés letiltva"
+
+#: src/commands/admin.py:212
+msgid "Saves bot's configuration"
+msgstr "A bot beállításainak mentése"
+
+#: src/commands/admin.py:216
+msgid "Configuration saved"
+msgstr "Beállítások elmentve"
+
+#: src/commands/admin.py:222
+msgid "Enables or disables voice transmission"
+msgstr "Hang aktiválása vagy letiltása"
+
+#: src/commands/admin.py:227
+msgid "Voice transmission disabled"
+msgstr "Hangaktiválás letiltva"
+
+#: src/commands/admin.py:233
+msgid "Restarts the bot"
+msgstr "Újraindítja a botot"
+
+#: src/commands/admin.py:237
+msgid "Restarting..."
+msgstr ""
+
+#: src/commands/admin.py:243
+msgid "Quits the bot"
+msgstr "Kilépteti a botot a szerverről"
+
+#: src/commands/admin.py:247
+msgid "Bye"
+msgstr ""
+
+#: src/commands/admin.py:253
+msgid "Returns current channel's ID"
+msgstr "Megadja az aktuális csatorna azonosítóját"
+
+#: src/commands/admin.py:262
+msgid "Enables or disables chat mode. When it is on, messages that are not commands are answered by the AI; when it is off, the bot accepts only commands"
+msgstr "Be- vagy kikapcsolja a csevegő módot. Bekapcsolva a nem parancs üzenetekre a mesterséges intelligencia válaszol, kikapcsolva a bot csak parancsokat fogad"
+
+#: src/commands/admin.py:277
+msgid "Chat mode enabled"
+msgstr "Csevegő mód bekapcsolva"
+
+#: src/commands/admin.py:277
+msgid "Chat mode disabled"
+msgstr "Csevegő mód kikapcsolva"
+
+#: src/commands/admin.py:283
+msgid "USERNAME PASSWORD [admin] Creates a user account on the TeamTalk server. Add admin to create an administrator"
+msgstr "FELHASZNÁLÓNÉV JELSZÓ [admin] Felhasználói fiókot hoz létre a TeamTalk szerveren. Az admin szóval adminisztrátort hoz létre"
+
+#: src/commands/admin.py:297
+msgid "USERNAME Deletes a user account from the TeamTalk server"
+msgstr "FELHASZNÁLÓNÉV Töröl egy felhasználói fiókot a TeamTalk szerverről"
+
+#: src/commands/admin.py:309
+msgid "Shows user accounts of the TeamTalk server"
+msgstr "Megjeleníti a TeamTalk szerver felhasználói fiókjait"
+
+#: src/commands/admin.py:318
+msgid "TEXT Sends a broadcast message to all users of the server"
+msgstr "SZÖVEG Körüzenetet küld a szerver összes felhasználójának"
+
+#: src/commands/admin.py:330
+msgid "USER Kicks a user from the server. USER is a nickname, username or #ID"
+msgstr "FELHASZNÁLÓ Kirúgja a felhasználót a szerverről. FELHASZNÁLÓ: becenév, felhasználónév vagy #ID"
+
+#: src/commands/admin.py:341
+msgid "USER Bans a user by IP address and username and kicks them from the server. USER is a nickname, username or #ID"
+msgstr "FELHASZNÁLÓ Kitiltja a felhasználót IP-cím és felhasználónév alapján, és kirúgja a szerverről. FELHASZNÁLÓ: becenév, felhasználónév vagy #ID"
+
+#: src/commands/admin.py:353
+msgid "IP/USERNAME Removes a server ban. Without an argument shows the ban list"
+msgstr "IP/FELHASZNÁLÓNÉV Feloldja a szerver kitiltást. Argumentum nélkül megjeleníti a kitiltások listáját"
+
+#: src/commands/admin.py:364
+msgid "NAME URL Adds a radio to the radio library"
+msgstr "NÉV URL Rádiót ad a rádiókönyvtárhoz"
+
+#: src/commands/admin.py:371
+#, python-brace-format
+msgid "Radio added: {}"
+msgstr "Rádió hozzáadva: {}"
+
+#: src/commands/admin.py:377
+msgid "NAME|NUMBER Removes a radio from the radio library"
+msgstr "NÉV|SZÁM Eltávolít egy rádiót a rádiókönyvtárból"
+
+#: src/commands/admin.py:382
+#, python-brace-format
+msgid "Radio removed: {}"
+msgstr "Rádió eltávolítva: {}"
+
+#: src/commands/user.py:9 src/player/mpv_player.py:51
+msgid "Single Track"
+msgstr "Egyetlen zeneszám"
+
+#: src/commands/user.py:10 src/player/mpv_player.py:52
+msgid "Repeat Track"
+msgstr "Zeneszám ismétlése"
+
+#: src/commands/user.py:11 src/player/mpv_player.py:53
+msgid "Track list"
+msgstr "Lejátszási lista"
+
+#: src/commands/user.py:12 src/player/mpv_player.py:54
+msgid "Repeat track list"
+msgstr "Lejátszási lista ismétlése"
+
+#: src/commands/user.py:13 src/player/mpv_player.py:55
+msgid "Random"
+msgstr "Véletlenszerű lejátszás"
+
+#: src/commands/user.py:32
+msgid "Shows command help"
+msgstr "Megjeleníti a parancsok súgóját"
+
+#: src/commands/user.py:40
+msgid "Shows information about the bot"
+msgstr "Megjeleníti a botra vonatkozó információkat"
+
+#: src/commands/user.py:43
+msgid ""
+"TeamTalk AI Agent: a media bot with Gemini chat.\n"
+"Author: Asilbek Keldibekov"
+msgstr ""
+"TeamTalk AI Agent: médiabot Gemini csevegéssel.\n"
+"Szerző: Asilbek Keldibekov"
+
+#: src/commands/user.py:49
+msgid "QUERY Plays tracks found for the query. If no query is given, plays or pauses current track"
+msgstr "LEKÉRDEZÉS A lekérdezés eredményéül kapott zeneszámok lejátszása. Ha nincs lekérdezés megadva, akkor az aktuális számot játssza le vagy szünetelteti"
+
+#: src/commands/user.py:60
+#, python-brace-format
+msgid "{nickname} requested {request}"
+msgstr "{nickname} kérte {request}"
+
+#: src/commands/user.py:62 src/commands/user.py:78 src/commands/user.py:302
+#: src/commands/user.py:350 src/commands/user.py:369
+#, python-brace-format
+msgid "Playing {}"
+msgstr "Lejátszás: {}"
+
+# | msgid "URL Plays a stream from bot given URL"
+#: src/commands/user.py:67
+msgid "URL Plays a stream from a given URL"
+msgstr "URL Egy adott URL-címről való lejátszás"
+
+#: src/commands/user.py:76
+#, python-brace-format
+msgid "{nickname} requested playing from a URL"
+msgstr "{nickname} egy URL címről kérvényezett lejátszást"
+
+#: src/commands/user.py:83
+msgid "Stops playback"
+msgstr "Szünetelteti a lejátszást"
+
+#: src/commands/user.py:87
+#, python-brace-format
+msgid "{nickname} stopped playback"
+msgstr "{nickname} szüneteltette a lejátszást"
+
+#: src/commands/user.py:88
+msgid "Playback stopped"
+msgstr ""
+
+#: src/commands/user.py:93
+msgid "Pauses playback"
+msgstr ""
+
+#: src/commands/user.py:104
+msgid "Resumes playback"
+msgstr ""
+
+#: src/commands/user.py:115
+#, python-brace-format
+msgid "VOLUME Sets the volume to a value between 0 and {max_volume}. If no volume is specified, the current volume level is displayed"
+msgstr "HANGERŐ A hangerőt 0 és {max_volume} közötti értékre állítja. Ha nincs megadva érték, akkor az aktuális hangerőszint jelenik meg"
+
+#: src/commands/user.py:154
+#, python-brace-format
+msgid "STEP Seeks current track backward. the default step is {seek_step} seconds"
+msgstr "VISSZA az aktuális tartalmat visszafelé pörgeti. Az alapértelmezett idő {seek_step} másodperc"
+
+#: src/commands/user.py:159
+#, python-brace-format
+msgid "STEP Seeks current track forward. the default step is {seek_step} seconds"
+msgstr "ELŐRE Az aktuális tartalmat előre pörgeti. Az alapértelmezett idő {seek_step} másodperc"
+
+#: src/commands/user.py:164
+msgid "Plays next track"
+msgstr "A következő zene lejátszása"
+
+#: src/commands/user.py:168 src/commands/user.py:177 src/commands/user.py:189
+#, python-brace-format
+msgid "Playing {} {}"
+msgstr "Lejátszás {} {}"
+
+#: src/commands/user.py:173
+msgid "Plays previous track"
+msgstr "Az előző tartalom lejátszása"
+
+#: src/commands/user.py:182
+msgid "NUMBER Selects track by number from the list of current results. Without a number shows the list"
+msgstr ""
+
+#: src/commands/user.py:194
+msgid "MODE Sets the playback mode. If no mode is specified, the current mode and a list of modes are displayed"
+msgstr "MÓD Lejátszási mód beállítása. Ha nincs megadva mód, az aktuálisan beállított mód, illetve a lehetséges opciók listája jelenik meg"
+
+#: src/commands/user.py:202 src/player/mpv_player.py:647
+msgid "Incorrect mode"
+msgstr ""
+
+#: src/commands/user.py:204
+#, python-brace-format
+msgid "Current mode: {mode}"
+msgstr "Jelenlegi mód: {mode}"
+
+#: src/commands/user.py:209
+msgid "SERVICE Selects the service to play from, sv SERVICE h returns additional help. If no service is specified, the current service and a list of available services are displayed"
+msgstr "SZOLGÁLTATÁS A forrás kiválasztása, az sv SZOLGÁLTATÁS h paranccsal további segítséget kaphatsz. Ha nincs megadva paraméter, az aktuális szolgáltatás és az elérhető opciók listája jelenik meg"
+
+#: src/commands/user.py:221
+#, python-brace-format
+msgid ""
+"Unknown service.\n"
+"{}"
+msgstr ""
+"Ismeretlen szolgáltatás.\n"
+"{}"
+
+#: src/commands/user.py:223
+msgid "This service has no additional help"
+msgstr "Ez a szolgáltatás nem tartalmaz további segítséget"
+
+#: src/commands/user.py:226
+#, python-brace-format
+msgid ""
+"Error: {error}\n"
+"{service} is disabled"
+msgstr ""
+"Hiba: {error}\n"
+"A {service} le van tiltva"
+
+#: src/commands/user.py:228 src/player/services.py:374
+#, python-brace-format
+msgid "{service} is disabled"
+msgstr "A {service} le van tiltva"
+
+#: src/commands/user.py:232
+#, python-brace-format
+msgid ""
+"Current service: {}\n"
+"Warning: {}"
+msgstr ""
+"Jelenlegi szolgáltatás: {}\n"
+"Figyelmeztetés: {}"
+
+#: src/commands/user.py:233
+#, python-brace-format
+msgid "Current service: {}"
+msgstr "Jelenlegi szolgáltatás: {}"
+
+# | msgid "" "SPEED Sets playback speed from bot.25 to 4. If no speed is
+# given,
+# | shows " "current speed"
+#: src/commands/user.py:238
+msgid "SPEED Sets playback speed from 0.25 to 4. If no speed is given, shows current speed"
+msgstr "SEBESSÉG Beállítja a lejátszási sebességet 0,25 és 4 között. Ha nincs megadva paraméter, az aktuális sebességet mutatja"
+
+#: src/commands/user.py:244 src/commands/user.py:249
+#, python-brace-format
+msgid "Current rate: {}"
+msgstr "Jelenlegi sebesség: {}"
+
+#: src/commands/user.py:254
+msgid "TONES Changes the key of the track in tones: pt 1 raises it by one tone, pt 0.5 by a half tone, pt -1 lowers it by one tone, pt 0 restores the original. From -6 to 6 in steps of 0.5. +/- before the number changes the current key. Without a value shows the current key"
+msgstr "HANGOK Hangokban változtatja a szám hangnemét: pt 1 egy egész hanggal emeli, pt 0.5 fél hanggal, pt -1 egy hanggal lejjebb viszi, pt 0 visszaállítja az eredetit. -6 és 6 között, 0.5-ös lépésekben. A szám előtti +/- a jelenlegi hangnemet módosítja. Érték nélkül a jelenlegi hangnemet mutatja"
+
+#: src/commands/user.py:277
+msgid "Key: original"
+msgstr "Hangnem: eredeti"
+
+#: src/commands/user.py:278
+#, python-brace-format
+msgid "Key: {} (in half tones: {})"
+msgstr "Hangnem: {} (félhangokban: {})"
+
+#: src/commands/user.py:283
+msgid "+/-NUMBER Manages favorite tracks. + adds the current track to favorites. - removes a track requested from favorites. If a number is specified after +/-, adds/removes a track with that number"
+msgstr "+/-SZÁM Kedvenc zeneszámok kezelése. A + hozzáadja az aktuális zeneszámot a kedvencekhez, a - eltávolítja azt. Ha a +/- után egy szám van megadva, hozzáadja/eltávolítja az ezzel a számmal rendelkező zeneszámot"
+
+#: src/commands/user.py:289
+msgid "This command is not available for guest users"
+msgstr "Ez a parancs vendégfelhasználók számára nem elérhető"
+
+#: src/commands/user.py:295
+msgid "This track is already in favorites"
+msgstr ""
+
+#: src/commands/user.py:311
+msgid "Gets a direct link to the current track"
+msgstr "Közvetlen linket kap az aktuális zeneszámhoz"
+
+#: src/commands/user.py:319
+msgid "Shows the radio library. Select the radio service with sv radio and play a radio with p NAME"
+msgstr "Megjeleníti a rádiókönyvtárat. Válaszd a rádió szolgáltatást az sv radio paranccsal, és indíts rádiót a p NÉV paranccsal"
+
+#: src/commands/user.py:325
+msgid "The radio list is empty"
+msgstr "A rádiólista üres"
+
+#: src/commands/user.py:326
+#, python-brace-format
+msgid "Radios ({}):"
+msgstr "Rádiók ({}):"
+
+#: src/commands/user.py:332
+msgid "[mp4] Downloads the current track as mp3 and uploads it to the channel. dl mp4 downloads the video (YouTube only)"
+msgstr "[mp4] Letölti az aktuális számot mp3-ként és feltölti a csatornára. A dl mp4 a videót tölti le (csak YouTube)"
+
+# | msgid "" "NUMBER Plays a track with  the given number from bot list of
+# | recent " "tracks. Without a number shows recent tracks"
+#: src/commands/user.py:344
+msgid "NUMBER Plays a track with  the given number from a list of recent tracks. Without a number shows recent tracks"
+msgstr "SZÁM A megadott számmal rendelkező zeneszámot játssza le a legutóbbi zeneszámok listájából. Szám megadása nélkül az előzményeket mutatja"
+
+#: src/commands/user.py:359
+msgid "QUERY Adds a track to the queue. Queued tracks are played after the current one, before the rest of the list. If nothing is playing, plays it at once"
+msgstr "KERESÉS Számot ad a sorhoz. A sorban lévő számok az aktuális után, a lista többi része előtt szólnak. Ha semmi sem szól, azonnal lejátssza"
+
+#: src/commands/user.py:370
+#, python-brace-format
+msgid "{nickname} added to the queue: {title}"
+msgstr "{nickname} hozzáadta a sorhoz: {title}"
+
+#: src/commands/user.py:372
+#, python-brace-format
+msgid "Added to the queue ({position}): {title}"
+msgstr "Hozzáadva a sorhoz ({position}): {title}"
+
+#: src/commands/user.py:377
+msgid "Shows the queue"
+msgstr "Megjeleníti a sort"
+
+#: src/commands/user.py:382
+msgid "The queue is empty"
+msgstr "A sor üres"
+
+#: src/commands/user.py:383
+msgid "Queue:"
+msgstr "Sor:"
+
+#: src/commands/user.py:388
+msgid "NUMBER Removes a track from the queue. Without a number clears the queue"
+msgstr "SZÁM Eltávolít egy számot a sorból. Szám nélkül törli a sort"
+
+#: src/commands/user.py:393
+#, python-brace-format
+msgid "Removed from the queue: {}"
+msgstr "Eltávolítva a sorból: {}"
+
+#: src/commands/user.py:395
+msgid "The queue is cleared"
+msgstr "A sor törölve"
+
+#: src/commands/user.py:400
+msgid "Shows what is playing now"
+msgstr ""
+
+#: src/commands/user.py:408
+msgid "Clears the AI chat history"
+msgstr ""
+
+#: src/commands/user.py:412
+msgid "Chat history cleared"
+msgstr ""
+
+#: src/commands/user.py:417
+msgid "Shows connection and player status"
+msgstr ""
+
+#: src/commands/user.py:425
+msgid "Shows numbered sound output and input devices for SOUND_OUTPUT_DEVICE and SOUND_INPUT_DEVICE in .env"
+msgstr "Megjeleníti a számozott kimeneti és bemeneti eszközöket a .env SOUND_OUTPUT_DEVICE és SOUND_INPUT_DEVICE beállításához"
+
+#: src/commands/user.py:454
+#, python-brace-format
+msgid ""
+"Current mode: {current_mode}\n"
+"{modes}"
+msgstr ""
+"Jelenlegi mód: {current_mode}\n"
+"{modes}"
+
+#: src/commands/user.py:469
+#, python-brace-format
+msgid "{} (Warning: {})"
+msgstr "{} (Figyelmeztetés: {})"
+
+#: src/commands/user.py:472
+#, python-brace-format
+msgid ""
+"Current service: {current_service}\n"
+"Available:\n"
+"{available_services}\n"
+"send sv SERVICE h for additional help"
+msgstr ""
+"Jelenlegi szolgáltatás: {current_service}\n"
+"Elérhető szolgáltatások: {available_services}\n"
+"Add ki az \"sv h\" parancsot egy adott szolgáltatással kapcsolatos további segítségért"
+
+#: src/commands/user.py:481
+msgid "Recent tracks"
+msgstr ""
+
+#: src/commands/user.py:481
+msgid "Favorites"
+msgstr ""
+
+#: src/player/library.py:97 src/player/mpv_player.py:339
+#: src/player/mpv_player.py:418 src/player/mpv_player.py:787
+#: src/player/mpv_player.py:799 src/player/mpv_player.py:826
+msgid "Out of list"
+msgstr "Listán kívül"
+
+#: src/player/manager.py:61 src/player/proc.py:150 src/player/proc.py:156
+#: src/player/proc.py:160
+msgid "The player did not start"
+msgstr ""
+
+#: src/player/mpv_player.py:247
+msgid "Incorrect key"
+msgstr "Hibás hangnem"
+
+#: src/player/mpv_player.py:254
+#, python-brace-format
+msgid "Cannot change the key: {}"
+msgstr "A hangnem nem módosítható: {}"
+
+#: src/player/mpv_player.py:284 src/player/mpv_player.py:591
+msgid "Cancelled"
+msgstr ""
+
+#: src/player/mpv_player.py:405
+msgid "No previous track"
+msgstr "Nincs előző tartalom"
+
+#: src/player/mpv_player.py:405
+msgid "No next track"
+msgstr "Nincs több tartalom"
+
+#: src/player/mpv_player.py:416
+msgid "Incorrect number"
+msgstr "Helytelen szám"
+
+#: src/player/mpv_player.py:587 src/player/services.py:459
+#: src/player/youtube.py:215
+#, python-brace-format
+msgid "Cannot open the stream: {}"
+msgstr ""
+
+#: src/player/mpv_player.py:594
+msgid "The stream did not start in time"
+msgstr ""
+
+#: src/player/mpv_player.py:667
+msgid "Seeking does not work for radio"
+msgstr "Rádiónál a tekerés nem működik"
+
+#: src/player/mpv_player.py:671
+msgid "Cannot seek here"
+msgstr ""
+
+#: src/player/mpv_player.py:678
+msgid "Speed must be from 0.25 to 4"
+msgstr ""
+
+#: src/player/mpv_player.py:776
+msgid "URL is not available"
+msgstr "Ez az URL nem elérhető"
+
+#: src/player/mpv_player.py:808
+msgid "Local files cannot be added to favorites"
+msgstr ""
+
+#: src/player/mpv_player.py:818
+msgid "This track is not in favorites"
+msgstr "Ez a szám nincs a kedvencek között"
+
+#: src/player/proc.py:198 src/player/proc.py:230
+msgid "The player crashed and will be restarted, please try again"
+msgstr ""
+
+#: src/player/proc.py:246
+msgid "The player did not respond in time"
+msgstr ""
+
+#: src/player/radio.py:179 src/player/services.py:441
+msgid "Incorrect protocol"
+msgstr "Helytelen protokoll"
+
+#: src/player/radio.py:181
+#, python-brace-format
+msgid "This radio is already in the list: {}"
+msgstr "Ez a rádió már szerepel a listán: {}"
+
+#: src/player/radio.py:201
+#, python-brace-format
+msgid "Several radios match, be more precise: {}"
+msgstr "Több rádió is egyezik, pontosíts: {}"
+
+#: src/player/radio.py:205 src/player/services.py:300
+#, python-brace-format
+msgid "This radio is not in the list: {}"
+msgstr "Ez a rádió nincs a listán: {}"
+
+#: src/player/radio.py:208
+#, python-brace-format
+msgid "This radio is in a shared playlist file, remove it on the server: {}"
+msgstr "Ez a rádió egy közös lejátszási listában van, a szerveren távolítsd el: {}"
+
+#: src/player/services.py:57
+msgid "This service does not support search"
+msgstr ""
+
+#: src/player/services.py:60 src/player/services.py:181
+#: src/player/services.py:266 src/player/services.py:413
+msgid "Cannot process stream URL"
+msgstr "Nem lehet feldolgozni a stream URL-címét"
+
+#: src/player/services.py:93
+msgid "YouTube search. You can also send a video or playlist link to p or u. Other sites supported by yt-dlp (SoundCloud, Bandcamp and so on) work through u."
+msgstr ""
+
+#: src/player/services.py:135
+msgid "VK audio. Needs VK_TOKEN in .env. Links to a user, group, playlist or single audio work through u."
+msgstr ""
+
+#: src/player/services.py:145 src/player/services.py:219
+#: src/player/services.py:224
+msgid "Token is not provided"
+msgstr "Nincs megadva token"
+
+#: src/player/services.py:150 src/player/services.py:213
+#, python-brace-format
+msgid "Library is not installed: {}"
+msgstr ""
+
+#: src/player/services.py:171 src/player/services.py:245
+#: src/player/services.py:393 src/player/services.py:438
+msgid "Nothing is found for your query"
+msgstr "Keresésed nem hozott eredményt"
+
+#: src/player/services.py:201
+msgid "Yandex Music. Without YANDEX_MUSIC_TOKEN only 30 second previews are available. Album, artist, playlist and track links work through u."
+msgstr ""
+
+#: src/player/services.py:226
+msgid "You don't have Yandex Plus"
+msgstr "Nincs Yandex Plus előfizetésed"
+
+#: src/player/services.py:285
+msgid "Radio library. p NAME plays a radio from the list (by name, part of the name or frequency), rl shows the list. Links are hidden, gl, dl, sf and sb do not work for radio."
+msgstr "Rádiókönyvtár. A p NÉV elindít egy rádiót a listáról (név, névrészlet vagy frekvencia alapján), az rl megmutatja a listát. A linkek rejtettek; a gl, dl, sf és sb rádiónál nem működik."
+
+#: src/player/services.py:347
+msgid "Disabled in settings"
+msgstr ""
+
+#: src/player/services.py:365
+msgid "Unknown service"
+msgstr ""
+
+#: src/player/services.py:391
+msgid "The selected service is currently unavailable"
+msgstr "A kiválasztott szolgáltatás jelenleg nem elérhető"
+
+#: src/player/services.py:440
+msgid "The path cannot be found"
+msgstr "Az elérési útvonal nem található"
+
+#: src/player/services.py:453
+msgid "The service did not respond in time"
+msgstr ""
+

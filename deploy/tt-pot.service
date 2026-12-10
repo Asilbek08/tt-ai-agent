@@ -1,0 +1,13 @@
+[Unit]
+Description=bgutil PO token provider (YouTube uchun)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/.local/share/tt-pot
+ExecStart=%h/.local/bin/node build/main.js --port 4418
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

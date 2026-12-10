@@ -1,0 +1,1017 @@
+# Russian translations for TTMediaBot.
+# Copyright (C) 2023 TTMediaBot-team
+# This file is distributed under the same license as the TTMediaBot project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: TT AI Agent\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-10 23:13+0500\n"
+"PO-Revision-Date: 2023-05-01 20:58+0500\n"
+"Last-Translator: Гумеров Амир Эдуардович <gumerov.amir.e@gmail.com>\n"
+"Language: ru\n"
+"Language-Team: ru <LL@li.org>\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: src/bot.py:278 src/commands/user.py:57 src/commands/user.py:110
+#, python-brace-format
+msgid "Playing: {track_name}"
+msgstr "Воспроизводится: {track_name}"
+
+#: src/bot.py:280 src/commands/user.py:56 src/commands/user.py:99
+#, python-brace-format
+msgid "Paused: {track_name}"
+msgstr "Приостановлено: {track_name}"
+
+#: src/bot.py:282 src/commands/admin.py:226
+msgid "Voice transmission enabled"
+msgstr "Передача речи включена"
+
+#: src/bot.py:489
+msgid "This channel does not exist"
+msgstr "Нет такого канала"
+
+#: src/bot.py:493
+#, python-brace-format
+msgid "Error joining channel: {error}"
+msgstr "Ошибка при присоединении к каналу: {error}"
+
+#: src/bot.py:498
+msgid "Joined the channel"
+msgstr "Вошёл в канал"
+
+#: src/bot.py:526 src/bot.py:534 src/bot.py:543 src/bot.py:605 src/bot.py:623
+#: src/bot.py:667 src/bot.py:856 src/bot.py:954 src/bot.py:999 src/bot.py:1055
+#: src/bot.py:1070 src/bot.py:1073 src/bot.py:1088 src/commands/__init__.py:100
+#: src/commands/user.py:466 src/player/proc.py:95 src/player/proc.py:189
+#: src/player/services.py:159 src/player/services.py:217
+#: src/player/services.py:357
+#, python-brace-format
+msgid "Error: {}"
+msgstr "Ошибка: {}"
+
+#: src/bot.py:528
+#, python-brace-format
+msgid "Account {} created"
+msgstr "Учётная запись {} создана"
+
+#: src/bot.py:536
+#, python-brace-format
+msgid "Account {} deleted"
+msgstr "Учётная запись {} удалена"
+
+#: src/bot.py:546 src/bot.py:639 src/commands/admin.py:23
+#: src/commands/admin.py:163 src/commands/user.py:305 src/commands/user.py:353
+#: src/commands/user.py:480 src/player/mpv_player.py:413
+#: src/player/mpv_player.py:785 src/player/mpv_player.py:824
+msgid "The list is empty"
+msgstr "Список пуст"
+
+#: src/bot.py:547
+#, python-brace-format
+msgid "Accounts ({}): {}"
+msgstr "Учётные записи ({}): {}"
+
+#: src/bot.py:596
+#, python-brace-format
+msgid "User not found: {}"
+msgstr "Пользователь не найден: {}"
+
+#: src/bot.py:598
+#, python-brace-format
+msgid "Several users match, be more precise: {}"
+msgstr "Подходят несколько пользователей, уточните: {}"
+
+#: src/bot.py:600
+#, python-brace-format
+msgid "Server administrators cannot be kicked or banned: {}"
+msgstr "Администраторов сервера нельзя выгнать или забанить: {}"
+
+#: src/bot.py:608
+#, python-brace-format
+msgid "{} is banned and kicked from the server"
+msgstr "{} забанен и выгнан с сервера"
+
+#: src/bot.py:609
+#, python-brace-format
+msgid "{} is kicked from the server"
+msgstr "{} выгнан с сервера"
+
+#: src/bot.py:640
+#, python-brace-format
+msgid "Bans ({}):"
+msgstr "Баны ({}):"
+
+#: src/bot.py:654
+#, python-brace-format
+msgid "No ban found for {}"
+msgstr "Бан для {} не найден"
+
+#: src/bot.py:669
+#, python-brace-format
+msgid "Ban removed: {}"
+msgstr "Бан снят: {}"
+
+#: src/bot.py:677
+msgid "Broadcast message sent"
+msgstr "Широковещательное сообщение отправлено"
+
+#: src/bot.py:738 src/commands/__init__.py:88
+#, python-brace-format
+msgid "Unknown command. Send \"{prefix}h\" for help."
+msgstr "Неизвестная команда. Отправьте \"{prefix}h\" для справки."
+
+#: src/bot.py:750 src/commands/__init__.py:106
+msgid "You are banned"
+msgstr "Вы заблокированы"
+
+#: src/bot.py:754 src/commands/__init__.py:110
+msgid "Bot is locked"
+msgstr "Бот заблокирован"
+
+#: src/bot.py:898 src/commands/user.py:58 src/commands/user.py:73
+msgid "Searching..."
+msgstr "Поиск..."
+
+#: src/bot.py:957 src/commands/user.py:124 src/commands/user.py:128
+#, python-brace-format
+msgid "Volume: {}"
+msgstr "Громкость: {}"
+
+#: src/bot.py:958
+#, python-brace-format
+msgid "Mode: {}"
+msgstr "Режим: {}"
+
+#: src/bot.py:959
+#, python-brace-format
+msgid "Service: {}"
+msgstr "Сервис: {}"
+
+#: src/bot.py:961
+#, python-brace-format
+msgid "Speed: {}"
+msgstr "Скорость: {}"
+
+#: src/bot.py:963
+#, python-brace-format
+msgid "Key: {}"
+msgstr "Тональность: {}"
+
+#: src/bot.py:965 src/bot.py:1027 src/commands/user.py:98
+#: src/commands/user.py:109 src/player/mpv_player.py:402
+#: src/player/mpv_player.py:665 src/player/mpv_player.py:746
+#: src/player/mpv_player.py:754 src/player/mpv_player.py:771
+#: src/player/mpv_player.py:803 src/player/mpv_player.py:815
+msgid "Nothing is playing"
+msgstr "Ничего не воспроизводится"
+
+#: src/bot.py:966
+msgid "Playing"
+msgstr "играет"
+
+#: src/bot.py:966
+msgid "Paused"
+msgstr "на паузе"
+
+#: src/bot.py:971
+msgid "live stream"
+msgstr "прямой эфир"
+
+#: src/bot.py:974
+#, python-brace-format
+msgid "Requested by: {}"
+msgstr "Запросил: {}"
+
+#: src/bot.py:976
+#, python-brace-format
+msgid "In queue: {}"
+msgstr "В очереди: {}"
+
+#: src/bot.py:984
+msgid "yes"
+msgstr "да"
+
+#: src/bot.py:984
+msgid "no"
+msgstr "нет"
+
+#: src/bot.py:986
+#, python-brace-format
+msgid "Connected: {}"
+msgstr "Подключён: {}"
+
+#: src/bot.py:987
+#, python-brace-format
+msgid "In channel: {}"
+msgstr "В канале: {}"
+
+#: src/bot.py:988
+#, python-brace-format
+msgid "Transmitting: {}"
+msgstr "Передача голоса: {}"
+
+#: src/bot.py:989
+#, python-brace-format
+msgid "Language: {}"
+msgstr "Язык: {}"
+
+#: src/bot.py:990
+#, python-brace-format
+msgid "AI model: {}"
+msgstr "Модель ИИ: {}"
+
+#: src/bot.py:1004
+msgid "Output devices:"
+msgstr "Устройства вывода:"
+
+#: src/bot.py:1005
+msgid "Input devices:"
+msgstr "Устройства ввода:"
+
+#: src/bot.py:1024 src/bot.py:1064
+msgid "Cannot upload file to channel"
+msgstr "Невозможно загрузить файл в канал"
+
+#: src/bot.py:1029 src/player/mpv_player.py:774 src/player/services.py:310
+msgid "This is not allowed for radio"
+msgstr "Для радио это недоступно"
+
+#: src/bot.py:1031
+msgid "Live streams cannot be downloaded"
+msgstr "Прямые трансляции не могут быть загружены"
+
+#: src/bot.py:1033
+msgid "Video can be downloaded only from YouTube"
+msgstr "Видео можно скачать только с YouTube"
+
+#: src/bot.py:1036
+msgid "Downloading video..."
+msgstr "Загрузка видео..."
+
+#: src/bot.py:1036
+msgid "Downloading..."
+msgstr "Скачивание..."
+
+#: src/bot.py:1079
+#, python-brace-format
+msgid "Uploaded: {}"
+msgstr "Загружено: {}"
+
+#: src/commands/__init__.py:108
+msgid "You are not in bot's channel"
+msgstr "Вы не в канале бота"
+
+#: src/commands/__init__.py:112
+msgid "This command is blocked"
+msgstr "Эта команда заблокирована"
+
+#: src/commands/__init__.py:121 src/player/proc.py:89
+msgid "Unknown command"
+msgstr "Неизвестная команда"
+
+#: src/commands/__init__.py:125
+msgid "Admin commands:"
+msgstr "Команды администратора:"
+
+#: src/commands/__init__.py:127
+#, python-brace-format
+msgid "Commands can be written with or without {prefix}."
+msgstr "Команды можно писать как с {prefix}, так и без него."
+
+#: src/commands/__init__.py:129
+msgid "Other messages are answered by the AI."
+msgstr "На остальные сообщения отвечает ИИ."
+
+#: src/commands/admin.py:16
+msgid "+/-COMMAND Blocks or unblocks commands. +COMMAND adds command to the blocklist. -COMMAND removes from it. Without a command shows the blocklist"
+msgstr "+/-КОМАНДА Блокирует или разблокирует команды. +КОМАНДА добавляет команду в список заблокированных команд. -КОМАНДА удаляет из него. Без команды показывает список заблокированных команд"
+
+#: src/commands/admin.py:32
+msgid "This command is already added"
+msgstr "Эта команда уже добавлена"
+
+#: src/commands/admin.py:35 src/commands/admin.py:171 src/commands/user.py:295
+msgid "Added"
+msgstr "Добавлен"
+
+#: src/commands/admin.py:37
+msgid "This command is not blocked"
+msgstr "Эта команда не заблокирована"
+
+#: src/commands/admin.py:40 src/commands/admin.py:176 src/commands/user.py:299
+msgid "Deleted"
+msgstr "Удалено"
+
+#: src/commands/admin.py:46
+msgid "GENDER Changes bot's gender. n neutral, m male, f female"
+msgstr "ПОЛ Меняет пол бота. n нейтральный, m мужской, f женский"
+
+#: src/commands/admin.py:54
+msgid "Gender changed"
+msgstr "Пол изменён"
+
+#: src/commands/admin.py:60
+msgid "LANGUAGE Changes bot's language"
+msgstr "ЯЗЫК Меняет язык бота"
+
+#: src/commands/admin.py:65
+#, python-brace-format
+msgid "Current language: {current_language}. Available languages: {available_languages}"
+msgstr "Текущий язык: {current_language}. Доступные языки: {available_languages}"
+
+#: src/commands/admin.py:72
+msgid "Incorrect language"
+msgstr "Неправильный язык"
+
+#: src/commands/admin.py:75
+msgid "The language has been changed"
+msgstr "Язык изменен"
+
+#: src/commands/admin.py:81
+msgid "NICKNAME Changes bot's nickname"
+msgstr "НИК Меняет ник бота"
+
+#: src/commands/admin.py:89
+msgid "Nickname changed"
+msgstr "Ник изменён"
+
+#: src/commands/admin.py:95
+msgid "STATUS Changes bot's status"
+msgstr "СТАТУС Меняет статус бота"
+
+#: src/commands/admin.py:100
+msgid "Status changed"
+msgstr "Статус изменён"
+
+#: src/commands/admin.py:106
+msgid "r/f Clears bot's cache. r clears recents, f clears favorites, without an option clears the entire cache"
+msgstr "r/f Очищает кеш бота. r очищает кеш недавно воспроизведенных треков, f очищает избранное, без опции очищает весь кеш"
+
+#: src/commands/admin.py:114
+msgid "Cache cleared"
+msgstr "Кеш очищен"
+
+#: src/commands/admin.py:114
+msgid "Recents cleared"
+msgstr "Недавние очищены"
+
+#: src/commands/admin.py:115
+msgid "Favorites cleared"
+msgstr "Избранное очищено"
+
+#: src/commands/admin.py:121
+msgid "Enables or disables sending of channel messages"
+msgstr "Включает или отключает отправку сообщений канала"
+
+#: src/commands/admin.py:126
+msgid "Channel messages enabled"
+msgstr "Сообщения канала включены"
+
+#: src/commands/admin.py:126
+msgid "Channel messages disabled"
+msgstr "Сообщения канала отключены"
+
+#: src/commands/admin.py:132
+msgid "Join channel. first argument is channel name or id, second argument is password, split argument \" | \", if password is undefined, don't type second argument"
+msgstr ""
+"Присоединиться к каналу.\n"
+"Первый аргумент это имя канала или его ID, второй аргумент это пароль канала, соединитель между аргументами \" | \".\n"
+"Если пароля в канале нет, не пишите второй аргумент"
+
+#: src/commands/admin.py:146
+msgid "Locks or unlocks the bot"
+msgstr "Блокирует или разблокирует бота"
+
+#: src/commands/admin.py:151
+msgid "Locked"
+msgstr "Заблокирован"
+
+#: src/commands/admin.py:151
+msgid "Unlocked"
+msgstr "Разблокирован"
+
+#: src/commands/admin.py:183
+msgid "This user is not in the admin list"
+msgstr "Этого пользователя нет в списке администраторов"
+
+#: src/commands/admin.py:184
+msgid "+/-USERNAME Manages a list of administrators. +USERNAME adds a user. -USERNAME removes it. Without an option shows the list"
+msgstr "+/-ИМЯ ПОЛЬЗОВАТЕЛЯ Управляет списком администраторов. +ИМЯ ПОЛЬЗОВАТЕЛЯ добавляет пользователя. -ИМЯ ПОЛЬЗОВАТЕЛЯ удаляет пользователя. Без опции показывает список"
+
+#: src/commands/admin.py:192
+msgid "This user is not banned"
+msgstr "Этот пользователь не забанен"
+
+#: src/commands/admin.py:193
+msgid "+/-USERNAME Manages a list of banned users. +USERNAME adds a user. -USERNAME removes it. Without an option shows the list"
+msgstr "+/-ИМЯ ПОЛЬЗОВАТЕЛЯ Управляет списком заблокированных пользователей. +ИМЯ ПОЛЬЗОВАТЕЛЯ добавляет пользователя. -ИМЯ ПОЛЬЗОВАТЕЛЯ удаляет пользователя. Без опции показывает список"
+
+#: src/commands/admin.py:200
+msgid "Enables or disables event handling"
+msgstr "Включает или отключает обработку событий"
+
+#: src/commands/admin.py:206
+msgid "Event handling is enabled"
+msgstr "Обработка событий включена"
+
+#: src/commands/admin.py:206
+msgid "Event handling is disabled"
+msgstr "Обработка событий отключена"
+
+#: src/commands/admin.py:212
+msgid "Saves bot's configuration"
+msgstr "Сохраняет конфигурацию бота"
+
+#: src/commands/admin.py:216
+msgid "Configuration saved"
+msgstr "Конфигурация сохранена"
+
+#: src/commands/admin.py:222
+msgid "Enables or disables voice transmission"
+msgstr "Включает или отключает передачу речи"
+
+#: src/commands/admin.py:227
+msgid "Voice transmission disabled"
+msgstr "Передача речи отключена"
+
+#: src/commands/admin.py:233
+msgid "Restarts the bot"
+msgstr "Перезапускает бота"
+
+#: src/commands/admin.py:237
+msgid "Restarting..."
+msgstr "Перезапуск..."
+
+#: src/commands/admin.py:243
+msgid "Quits the bot"
+msgstr "Закрывает бота"
+
+#: src/commands/admin.py:247
+msgid "Bye"
+msgstr "Пока"
+
+#: src/commands/admin.py:253
+msgid "Returns current channel's ID"
+msgstr "Выводит id текущего канала"
+
+#: src/commands/admin.py:262
+msgid "Enables or disables chat mode. When it is on, messages that are not commands are answered by the AI; when it is off, the bot accepts only commands"
+msgstr "Включает или выключает режим чата. Когда он включён, на сообщения, которые не являются командами, отвечает ИИ; когда выключен, бот принимает только команды"
+
+#: src/commands/admin.py:277
+msgid "Chat mode enabled"
+msgstr "Режим чата включён"
+
+#: src/commands/admin.py:277
+msgid "Chat mode disabled"
+msgstr "Режим чата выключен"
+
+#: src/commands/admin.py:283
+msgid "USERNAME PASSWORD [admin] Creates a user account on the TeamTalk server. Add admin to create an administrator"
+msgstr "ЛОГИН ПАРОЛЬ [admin] Создаёт учётную запись на сервере TeamTalk. Добавьте admin, чтобы создать администратора"
+
+#: src/commands/admin.py:297
+msgid "USERNAME Deletes a user account from the TeamTalk server"
+msgstr "ЛОГИН Удаляет учётную запись с сервера TeamTalk"
+
+#: src/commands/admin.py:309
+msgid "Shows user accounts of the TeamTalk server"
+msgstr "Показывает учётные записи сервера TeamTalk"
+
+#: src/commands/admin.py:318
+msgid "TEXT Sends a broadcast message to all users of the server"
+msgstr "ТЕКСТ Отправляет широковещательное сообщение всем пользователям сервера"
+
+#: src/commands/admin.py:330
+msgid "USER Kicks a user from the server. USER is a nickname, username or #ID"
+msgstr "ПОЛЬЗОВАТЕЛЬ Выгоняет пользователя с сервера. ПОЛЬЗОВАТЕЛЬ — ник, логин или #ID"
+
+#: src/commands/admin.py:341
+msgid "USER Bans a user by IP address and username and kicks them from the server. USER is a nickname, username or #ID"
+msgstr "ПОЛЬЗОВАТЕЛЬ Банит пользователя по IP-адресу и логину и выгоняет с сервера. ПОЛЬЗОВАТЕЛЬ — ник, логин или #ID"
+
+#: src/commands/admin.py:353
+msgid "IP/USERNAME Removes a server ban. Without an argument shows the ban list"
+msgstr "IP/ЛОГИН Снимает бан на сервере. Без аргумента показывает список банов"
+
+#: src/commands/admin.py:364
+msgid "NAME URL Adds a radio to the radio library"
+msgstr "НАЗВАНИЕ ССЫЛКА Добавляет радио в библиотеку"
+
+#: src/commands/admin.py:371
+#, python-brace-format
+msgid "Radio added: {}"
+msgstr "Радио добавлено: {}"
+
+#: src/commands/admin.py:377
+msgid "NAME|NUMBER Removes a radio from the radio library"
+msgstr "НАЗВАНИЕ|НОМЕР Удаляет радио из библиотеки"
+
+#: src/commands/admin.py:382
+#, python-brace-format
+msgid "Radio removed: {}"
+msgstr "Радио удалено: {}"
+
+#: src/commands/user.py:9 src/player/mpv_player.py:51
+msgid "Single Track"
+msgstr "Один трек"
+
+#: src/commands/user.py:10 src/player/mpv_player.py:52
+msgid "Repeat Track"
+msgstr "Повтор трека"
+
+#: src/commands/user.py:11 src/player/mpv_player.py:53
+msgid "Track list"
+msgstr "Список треков"
+
+#: src/commands/user.py:12 src/player/mpv_player.py:54
+msgid "Repeat track list"
+msgstr "Повтор списка треков"
+
+#: src/commands/user.py:13 src/player/mpv_player.py:55
+msgid "Random"
+msgstr "Случайный трек"
+
+#: src/commands/user.py:32
+msgid "Shows command help"
+msgstr "Показывает справку по командам"
+
+#: src/commands/user.py:40
+msgid "Shows information about the bot"
+msgstr "Показывает информацию о боте"
+
+#: src/commands/user.py:43
+msgid ""
+"TeamTalk AI Agent: a media bot with Gemini chat.\n"
+"Author: Asilbek Keldibekov"
+msgstr ""
+"TeamTalk AI Agent: медиабот с чатом Gemini.\n"
+"Автор: Asilbek Keldibekov"
+
+#: src/commands/user.py:49
+msgid "QUERY Plays tracks found for the query. If no query is given, plays or pauses current track"
+msgstr "ЗАПРОС Воспроизводит найденные по запросу треки. Если запрос не указан, запускает или приостанавливает  воспроизведение текущего трека"
+
+#: src/commands/user.py:60
+#, python-brace-format
+msgid "{nickname} requested {request}"
+msgstr "{nickname} запросил {request}"
+
+#: src/commands/user.py:62 src/commands/user.py:78 src/commands/user.py:302
+#: src/commands/user.py:350 src/commands/user.py:369
+#, python-brace-format
+msgid "Playing {}"
+msgstr "Воспроизводится {}"
+
+# | msgid "URL Plays a stream from bot given URL"
+#: src/commands/user.py:67
+msgid "URL Plays a stream from a given URL"
+msgstr "АДРЕс Воспроизводит поток по заданному адресу"
+
+#: src/commands/user.py:76
+#, python-brace-format
+msgid "{nickname} requested playing from a URL"
+msgstr "{nickname} запросил воспроизведение потока"
+
+#: src/commands/user.py:83
+msgid "Stops playback"
+msgstr "Останавливает воспроизведение"
+
+#: src/commands/user.py:87
+#, python-brace-format
+msgid "{nickname} stopped playback"
+msgstr "{nickname} остановил воспроизведение"
+
+#: src/commands/user.py:88
+msgid "Playback stopped"
+msgstr "Воспроизведение остановлено"
+
+#: src/commands/user.py:93
+msgid "Pauses playback"
+msgstr "Ставит воспроизведение на паузу"
+
+#: src/commands/user.py:104
+msgid "Resumes playback"
+msgstr "Продолжает воспроизведение"
+
+#: src/commands/user.py:115
+#, python-brace-format
+msgid "VOLUME Sets the volume to a value between 0 and {max_volume}. If no volume is specified, the current volume level is displayed"
+msgstr "ГРОМКОСТЬ Устанавливает для громкости значение от 0 до {max_volume}. Если громкость не указана, отображается текущий уровень громкости"
+
+#: src/commands/user.py:154
+#, python-brace-format
+msgid "STEP Seeks current track backward. the default step is {seek_step} seconds"
+msgstr "ШАГ Прокручивает текущий трек назад. шаг по умолчанию {seek_step} секунды"
+
+#: src/commands/user.py:159
+#, python-brace-format
+msgid "STEP Seeks current track forward. the default step is {seek_step} seconds"
+msgstr "ШАГ Прокручивает текущий трек вперед. шаг по умолчанию {seek_step} секунды"
+
+#: src/commands/user.py:164
+msgid "Plays next track"
+msgstr "Воспроизводит следующий трек"
+
+#: src/commands/user.py:168 src/commands/user.py:177 src/commands/user.py:189
+#, python-brace-format
+msgid "Playing {} {}"
+msgstr "Воспроизводится {} {}"
+
+#: src/commands/user.py:173
+msgid "Plays previous track"
+msgstr "Воспроизводит предыдущий трек"
+
+#: src/commands/user.py:182
+msgid "NUMBER Selects track by number from the list of current results. Without a number shows the list"
+msgstr "НОМЕР Выбирает трек по номеру из списка текущих результатов. Без номера показывает список"
+
+#: src/commands/user.py:194
+msgid "MODE Sets the playback mode. If no mode is specified, the current mode and a list of modes are displayed"
+msgstr "РЕЖИМ Устанавливает режим воспроизведения. Если режим не указан, отображается текущий режим и список режимов"
+
+#: src/commands/user.py:202 src/player/mpv_player.py:647
+msgid "Incorrect mode"
+msgstr "Неверный режим"
+
+#: src/commands/user.py:204
+#, python-brace-format
+msgid "Current mode: {mode}"
+msgstr "Текущий режим: {mode}"
+
+#: src/commands/user.py:209
+msgid "SERVICE Selects the service to play from, sv SERVICE h returns additional help. If no service is specified, the current service and a list of available services are displayed"
+msgstr ""
+"СЕРВИС Выбирает сервис для воспроизведения. Если сервис не указан, показывает текущий сервис и список доступных\n"
+"Если набрать \"sv имя сервиса h\", покажет справку"
+
+#: src/commands/user.py:221
+#, python-brace-format
+msgid ""
+"Unknown service.\n"
+"{}"
+msgstr ""
+"Неизвестный сервис.\n"
+"{}"
+
+#: src/commands/user.py:223
+msgid "This service has no additional help"
+msgstr "Этот сервис не содержит дополнительной справки"
+
+#: src/commands/user.py:226
+#, python-brace-format
+msgid ""
+"Error: {error}\n"
+"{service} is disabled"
+msgstr ""
+"Ошибка: {error}\n"
+"{service} отключён"
+
+#: src/commands/user.py:228 src/player/services.py:374
+#, python-brace-format
+msgid "{service} is disabled"
+msgstr "{service} отключён"
+
+#: src/commands/user.py:232
+#, python-brace-format
+msgid ""
+"Current service: {}\n"
+"Warning: {}"
+msgstr ""
+"Текущий сервис: {}\n"
+"Предупреждение: {}"
+
+#: src/commands/user.py:233
+#, python-brace-format
+msgid "Current service: {}"
+msgstr "Текущий сервис: {}"
+
+# | msgid "" "SPEED Sets playback speed from bot.25 to 4. If no speed is
+# given,
+# | shows " "current speed"
+#: src/commands/user.py:238
+msgid "SPEED Sets playback speed from 0.25 to 4. If no speed is given, shows current speed"
+msgstr "СКОРОСТЬ Устанавливает скорость воспроизведения от 0.25 до 4. Если скорость не указана, показывает текущую скорость"
+
+#: src/commands/user.py:244 src/commands/user.py:249
+#, python-brace-format
+msgid "Current rate: {}"
+msgstr "Текущая скорость: {}"
+
+#: src/commands/user.py:254
+msgid "TONES Changes the key of the track in tones: pt 1 raises it by one tone, pt 0.5 by a half tone, pt -1 lowers it by one tone, pt 0 restores the original. From -6 to 6 in steps of 0.5. +/- before the number changes the current key. Without a value shows the current key"
+msgstr "ТОНЫ Меняет тональность трека в тонах: pt 1 повышает на тон, pt 0.5 на полутон, pt -1 понижает на тон, pt 0 возвращает исходную. От -6 до 6 с шагом 0.5. +/- перед числом меняет текущую тональность. Без значения показывает текущую"
+
+#: src/commands/user.py:277
+msgid "Key: original"
+msgstr "Тональность: исходная"
+
+#: src/commands/user.py:278
+#, python-brace-format
+msgid "Key: {} (in half tones: {})"
+msgstr "Тональность: {} (в полутонах: {})"
+
+#: src/commands/user.py:283
+msgid "+/-NUMBER Manages favorite tracks. + adds the current track to favorites. - removes a track requested from favorites. If a number is specified after +/-, adds/removes a track with that number"
+msgstr "+/-НОМЕР Управляет списком избранных треков. + добавляет текущий трек в избранное. - удаляет запрошенный трек из избранного. Если номер указан после +/-, добавляет/удаляет трек с этим номером"
+
+#: src/commands/user.py:289
+msgid "This command is not available for guest users"
+msgstr "Эта команда недоступна для анонимных пользователей"
+
+#: src/commands/user.py:295
+msgid "This track is already in favorites"
+msgstr "Этот трек уже в избранном"
+
+#: src/commands/user.py:311
+msgid "Gets a direct link to the current track"
+msgstr "Получает прямую ссылку на текущий трек"
+
+#: src/commands/user.py:319
+msgid "Shows the radio library. Select the radio service with sv radio and play a radio with p NAME"
+msgstr "Показывает библиотеку радио. Выберите сервис радио через sv radio и включите радио через p НАЗВАНИЕ"
+
+#: src/commands/user.py:325
+msgid "The radio list is empty"
+msgstr "Список радио пуст"
+
+#: src/commands/user.py:326
+#, python-brace-format
+msgid "Radios ({}):"
+msgstr "Радио ({}):"
+
+#: src/commands/user.py:332
+msgid "[mp4] Downloads the current track as mp3 and uploads it to the channel. dl mp4 downloads the video (YouTube only)"
+msgstr "[mp4] Скачивает текущий трек в mp3 и загружает его в канал. dl mp4 скачивает видео (только YouTube)"
+
+# | msgid "" "NUMBER Plays a track with  the given number from bot list of
+# | recent " "tracks. Without a number shows recent tracks"
+#: src/commands/user.py:344
+msgid "NUMBER Plays a track with  the given number from a list of recent tracks. Without a number shows recent tracks"
+msgstr "НОМЕР Воспроизводит трек с заданным номером из списка последних треков. Без номера показывает последние треки"
+
+#: src/commands/user.py:359
+msgid "QUERY Adds a track to the queue. Queued tracks are played after the current one, before the rest of the list. If nothing is playing, plays it at once"
+msgstr "ЗАПРОС Добавляет трек в очередь. Треки из очереди играют после текущего, перед остальным списком. Если ничего не играет, включает сразу"
+
+#: src/commands/user.py:370
+#, python-brace-format
+msgid "{nickname} added to the queue: {title}"
+msgstr "{nickname} добавил в очередь: {title}"
+
+#: src/commands/user.py:372
+#, python-brace-format
+msgid "Added to the queue ({position}): {title}"
+msgstr "Добавлено в очередь ({position}): {title}"
+
+#: src/commands/user.py:377
+msgid "Shows the queue"
+msgstr "Показывает очередь"
+
+#: src/commands/user.py:382
+msgid "The queue is empty"
+msgstr "Очередь пуста"
+
+#: src/commands/user.py:383
+msgid "Queue:"
+msgstr "Очередь:"
+
+#: src/commands/user.py:388
+msgid "NUMBER Removes a track from the queue. Without a number clears the queue"
+msgstr "НОМЕР Удаляет трек из очереди. Без номера очищает очередь"
+
+#: src/commands/user.py:393
+#, python-brace-format
+msgid "Removed from the queue: {}"
+msgstr "Удалено из очереди: {}"
+
+#: src/commands/user.py:395
+msgid "The queue is cleared"
+msgstr "Очередь очищена"
+
+#: src/commands/user.py:400
+msgid "Shows what is playing now"
+msgstr "Показывает, что сейчас играет"
+
+#: src/commands/user.py:408
+msgid "Clears the AI chat history"
+msgstr "Очищает историю чата с ИИ"
+
+#: src/commands/user.py:412
+msgid "Chat history cleared"
+msgstr "История чата очищена"
+
+#: src/commands/user.py:417
+msgid "Shows connection and player status"
+msgstr "Показывает состояние подключения и плеера"
+
+#: src/commands/user.py:425
+msgid "Shows numbered sound output and input devices for SOUND_OUTPUT_DEVICE and SOUND_INPUT_DEVICE in .env"
+msgstr "Показывает пронумерованные устройства вывода и ввода для SOUND_OUTPUT_DEVICE и SOUND_INPUT_DEVICE в .env"
+
+#: src/commands/user.py:454
+#, python-brace-format
+msgid ""
+"Current mode: {current_mode}\n"
+"{modes}"
+msgstr ""
+"Текущий_ режим: {current_mode}\n"
+"{modes}"
+
+#: src/commands/user.py:469
+#, python-brace-format
+msgid "{} (Warning: {})"
+msgstr "{} (Предупреждение: {})"
+
+#: src/commands/user.py:472
+#, python-brace-format
+msgid ""
+"Current service: {current_service}\n"
+"Available:\n"
+"{available_services}\n"
+"send sv SERVICE h for additional help"
+msgstr ""
+"Текущий сервис: {current_service}\n"
+"Доступные: {available_services}\n"
+"Отправьте \"sv имя сервиса h\" для дополнительной справки по конкретному сервису"
+
+#: src/commands/user.py:481
+msgid "Recent tracks"
+msgstr "Недавние треки"
+
+#: src/commands/user.py:481
+msgid "Favorites"
+msgstr "Избранное"
+
+#: src/player/library.py:97 src/player/mpv_player.py:339
+#: src/player/mpv_player.py:418 src/player/mpv_player.py:787
+#: src/player/mpv_player.py:799 src/player/mpv_player.py:826
+msgid "Out of list"
+msgstr "Вне списка"
+
+#: src/player/manager.py:61 src/player/proc.py:150 src/player/proc.py:156
+#: src/player/proc.py:160
+msgid "The player did not start"
+msgstr "Плеер не запустился"
+
+#: src/player/mpv_player.py:247
+msgid "Incorrect key"
+msgstr "Неверная тональность"
+
+#: src/player/mpv_player.py:254
+#, python-brace-format
+msgid "Cannot change the key: {}"
+msgstr "Не удалось изменить тональность: {}"
+
+#: src/player/mpv_player.py:284 src/player/mpv_player.py:591
+msgid "Cancelled"
+msgstr "Отменено"
+
+#: src/player/mpv_player.py:405
+msgid "No previous track"
+msgstr "Нет предыдущего трека"
+
+#: src/player/mpv_player.py:405
+msgid "No next track"
+msgstr "Нет следующего трека"
+
+#: src/player/mpv_player.py:416
+msgid "Incorrect number"
+msgstr "Неверный номер"
+
+#: src/player/mpv_player.py:587 src/player/services.py:459
+#: src/player/youtube.py:215
+#, python-brace-format
+msgid "Cannot open the stream: {}"
+msgstr "Не удалось открыть поток: {}"
+
+#: src/player/mpv_player.py:594
+msgid "The stream did not start in time"
+msgstr "Поток не запустился вовремя"
+
+#: src/player/mpv_player.py:667
+msgid "Seeking does not work for radio"
+msgstr "Перемотка для радио не работает"
+
+#: src/player/mpv_player.py:671
+msgid "Cannot seek here"
+msgstr "Здесь перемотка невозможна"
+
+#: src/player/mpv_player.py:678
+msgid "Speed must be from 0.25 to 4"
+msgstr "Скорость должна быть от 0.25 до 4"
+
+#: src/player/mpv_player.py:776
+msgid "URL is not available"
+msgstr "Поток не доступен"
+
+#: src/player/mpv_player.py:808
+msgid "Local files cannot be added to favorites"
+msgstr "Локальные файлы нельзя добавить в избранное"
+
+#: src/player/mpv_player.py:818
+msgid "This track is not in favorites"
+msgstr "Этого трека нет в избранном"
+
+#: src/player/proc.py:198 src/player/proc.py:230
+msgid "The player crashed and will be restarted, please try again"
+msgstr "Плеер упал и будет перезапущен, попробуйте ещё раз"
+
+#: src/player/proc.py:246
+msgid "The player did not respond in time"
+msgstr "Плеер не ответил вовремя"
+
+#: src/player/radio.py:179 src/player/services.py:441
+msgid "Incorrect protocol"
+msgstr "Неверный протокол"
+
+#: src/player/radio.py:181
+#, python-brace-format
+msgid "This radio is already in the list: {}"
+msgstr "Это радио уже есть в списке: {}"
+
+#: src/player/radio.py:201
+#, python-brace-format
+msgid "Several radios match, be more precise: {}"
+msgstr "Подходят несколько радио, уточните: {}"
+
+#: src/player/radio.py:205 src/player/services.py:300
+#, python-brace-format
+msgid "This radio is not in the list: {}"
+msgstr "Этого радио нет в списке: {}"
+
+#: src/player/radio.py:208
+#, python-brace-format
+msgid "This radio is in a shared playlist file, remove it on the server: {}"
+msgstr "Это радио в общем плейлисте, удалите его на сервере: {}"
+
+#: src/player/services.py:57
+msgid "This service does not support search"
+msgstr "Этот сервис не поддерживает поиск"
+
+#: src/player/services.py:60 src/player/services.py:181
+#: src/player/services.py:266 src/player/services.py:413
+msgid "Cannot process stream URL"
+msgstr "Невозможно обработать адрес потока"
+
+#: src/player/services.py:93
+msgid "YouTube search. You can also send a video or playlist link to p or u. Other sites supported by yt-dlp (SoundCloud, Bandcamp and so on) work through u."
+msgstr "Поиск на YouTube. В p или u можно также отправить ссылку на видео или плейлист. Другие сайты, поддерживаемые yt-dlp (SoundCloud, Bandcamp и т. д.), работают через u."
+
+#: src/player/services.py:135
+msgid "VK audio. Needs VK_TOKEN in .env. Links to a user, group, playlist or single audio work through u."
+msgstr "Аудио VK. Нужен VK_TOKEN в .env. Ссылки на пользователя, группу, плейлист или отдельное аудио работают через u."
+
+#: src/player/services.py:145 src/player/services.py:219
+#: src/player/services.py:224
+msgid "Token is not provided"
+msgstr "Токен не предоставлен"
+
+#: src/player/services.py:150 src/player/services.py:213
+#, python-brace-format
+msgid "Library is not installed: {}"
+msgstr "Библиотека не установлена: {}"
+
+#: src/player/services.py:171 src/player/services.py:245
+#: src/player/services.py:393 src/player/services.py:438
+msgid "Nothing is found for your query"
+msgstr "По вашему запросу ничего не найдено"
+
+#: src/player/services.py:201
+msgid "Yandex Music. Without YANDEX_MUSIC_TOKEN only 30 second previews are available. Album, artist, playlist and track links work through u."
+msgstr "Яндекс Музыка. Без YANDEX_MUSIC_TOKEN доступны только 30-секундные фрагменты. Ссылки на альбом, исполнителя, плейлист и трек работают через u."
+
+#: src/player/services.py:226
+msgid "You don't have Yandex Plus"
+msgstr "У вас нет Яндекс Плюс"
+
+#: src/player/services.py:285
+msgid "Radio library. p NAME plays a radio from the list (by name, part of the name or frequency), rl shows the list. Links are hidden, gl, dl, sf and sb do not work for radio."
+msgstr "Библиотека радио. p НАЗВАНИЕ включает радио из списка (по названию, части названия или частоте), rl — список. Ссылки скрыты, для радио gl, dl, sf и sb не работают."
+
+#: src/player/services.py:347
+msgid "Disabled in settings"
+msgstr "Отключено в настройках"
+
+#: src/player/services.py:365
+msgid "Unknown service"
+msgstr "Неизвестный сервис"
+
+#: src/player/services.py:391
+msgid "The selected service is currently unavailable"
+msgstr "В данный момент выбранный сервис недоступен"
+
+#: src/player/services.py:440
+msgid "The path cannot be found"
+msgstr "Путь не найден"
+
+#: src/player/services.py:453
+msgid "The service did not respond in time"
+msgstr "Сервис не ответил вовремя"
+
