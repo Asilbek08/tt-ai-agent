@@ -66,7 +66,7 @@ bilan BearWare saytidan yuklab olinadi.
 1. Loyihani yuklab oling:
 
 ```powershell
-git clone https://github.com/<foydalanuvchi>/tt-ai-agent.git
+git clone https://github.com/Asilbek08/tt-ai-agent.git
 ```
 
 ```powershell
@@ -121,7 +121,7 @@ copy .env.example .env
 1. Loyihani yuklab oling:
 
 ```bash
-git clone https://github.com/<foydalanuvchi>/tt-ai-agent.git ~/tt-ai-agent
+git clone https://github.com/Asilbek08/tt-ai-agent.git ~/tt-ai-agent
 cd ~/tt-ai-agent
 ```
 
